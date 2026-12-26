@@ -7,39 +7,68 @@
 <p align="center">
   <a href="https://mbotj.com/en/"><img src="images/website.svg" width="44%" alt="Visit website · mbotj.com"></a>
   &nbsp;
-  <a href="https://t.me/MbotjApp"><img src="images/shop.svg" width="44%" alt="Open shop · @MbotjApp"></a>
+  <a href="https://t.me/mbotjbot"><img src="images/shop.svg" width="44%" alt="Open shop · @mbotjbot"></a>
 </p>
 
 <p align="center">
   <a href="https://mbotj.com/en/#catalog">Catalog</a> · <a href="https://mbotj.com/en/#user-help">Buying guide</a> · <a href="https://mbotj.com/en/#agent-help">Open a shop</a> · <a href="https://mbotj.com/en/#knowledge-help">Help center</a> · <a href="https://mbotj.com/en/#rules">Terms</a> · <a href="https://mbotj.com/en/#supplier">Partnerships</a>
 </p>
 
-## Products and services
+## Products, plans and buying guides
 
-Select a product to read its guide. Check stock, pricing and regional availability in your store bot.
+Select a product for details. The options below are examples. Check coverage, stock and final prices in your store bot.
 
-| Product | Before you order |
+| Product | What it does and how to choose |
 | --- | --- |
-| [Telegram Premium](https://mbotj.com/en/#service-membership) | Check the recipient’s username and choose a 3, 6 or 12-month subscription for yourself or a friend. |
-| [Telegram Stars](https://mbotj.com/en/#service-stars) | Confirm the recipient, the number of Stars and the total price before you buy. |
-| [Travel eSIM data plans](https://mbotj.com/en/#service-esim) | Compare destinations, data and validity. Check device compatibility and when the plan starts. |
-| [TRON Energy rental](https://mbotj.com/en/#service-energy) | Compare short rentals, timed plans and per-transaction options. Verify the receiving address and duration. |
-| [Wallet address alerts](https://mbotj.com/en/#service-monitor) | Select the network, asset and amount range for transfer notifications. |
-| [Token exchange](https://mbotj.com/en/#service-exchange) | Check the direction of the swap, network, quote and expected amount. |
-| [Telegram accounts](https://mbotj.com/en/#service-telegram) | Compare regions, delivery formats and inspection windows for Telegram1 and Telegram2. |
-| [SMS reception](https://mbotj.com/en/#service-sms) | Check regional and usage restrictions, number type and validity. |
-| [Proxy IP](https://mbotj.com/en/#catalog-proxy-ip) | Preview only. Compare dedicated or shared IPv4, IPv6 and Telegram proxies by region and term. |
-| [Social media promotion](https://mbotj.com/en/#service-traffic) | Check the target link and delivery terms for Telegram, TikTok, Instagram and other platforms. |
-| [Platform accounts](https://mbotj.com/en/#catalog-platform-accounts) | Preview only. Review delivery and inspection terms for social accounts, email and Apple ID. |
-| [Store products](https://mbotj.com/en/#service-store) | Check how the shop delivers codes, files or physical items and how long you have to report an issue. |
+| [Telegram Premium](https://mbotj.com/en/#service-membership) | Give yourself or a friend a 3, 6 or 12-month subscription. Verify the recipient’s @username and profile before paying, then check Premium status on that account. |
+| [Telegram Stars](https://mbotj.com/en/#service-stars) | Pay for digital content within Telegram. Compare quantities such as 50, 100, 250 or 500 Stars. Check the recipient, total price and resulting Stars balance. |
+| [Data-only eSIM](https://mbotj.com/en/#service-esim) | For maps, messages and mobile internet. Compare 3 GB for 3 days with 15 GB for 30 days. For a trip to Hong Kong and Macao, check that both destinations are covered. |
+| [eSIM with a number](https://mbotj.com/en/#service-esim) | If you need a phone number, check its region and support for calls and SMS. Some services may not send verification messages to it. |
+| [Reloadable eSIM](https://mbotj.com/en/#service-esim) | For longer stays, compare 90, 180 or 365-day options. Check whether you can top up the same line. Look up your number and remaining data in the original shop. |
+| [TRON Energy flash rental](https://mbotj.com/en/#service-energy) | For a short window, compare 15-minute and 1-hour rentals. Check the address, units of Energy and start time. |
+| [Timed or per-use Energy](https://mbotj.com/en/#service-energy) | For regular use, compare 24 hours, 72 hours or 30 days. For per-transaction plans, check the count, allowance per use and expiry of unused units. |
+| [TRX exchange](https://mbotj.com/en/#service-exchange) | For the TRON network. Check the swap direction, destination network and expected TRX amount. |
+| [GRAM exchange](https://mbotj.com/en/#service-exchange) | For the TON network. Verify the asset and destination, then check the result in the original order. |
+| [Wallet address alerts](https://mbotj.com/en/#service-monitor) | Follow incoming or outgoing transfers. Choose a plan, add a public address and filter by asset and amount. Only new matching activity triggers alerts. |
+| [Telegram1 accounts](https://mbotj.com/en/#service-telegram) | Compare country, calling code, account age, membership, delivery files and the inspection window. |
+| [Telegram2 accounts](https://mbotj.com/en/#service-telegram) | A separate Telegram account catalog. Compare the delivery format and terms for the same region. The number identifies the catalog, not an account grade. |
+| [SMS reception](https://mbotj.com/en/#service-sms) | Select a country, service and validity period. Look for the number and messages in My Numbers. Check age, regional and usage restrictions. |
+| [Proxy IP](https://mbotj.com/en/#catalog-proxy-ip) | Preview only. Compare dedicated IPv4, shared IPv4, IPv6 and Telegram proxies by client support, protocol, region, access method and term. |
+| [Social media promotion](https://mbotj.com/en/#service-traffic) | Select the platform and check whether the target is a channel, profile or post. Confirm the metric, quantity and delivery window. Use only authorized public links. |
+| [Digital store items](https://mbotj.com/en/#service-store) | Codes, text and files are delivered with the order. Open the delivery message in the original shop and check the quantity and instructions. |
+| [Physical store items](https://mbotj.com/en/#service-store) | Check shipping coverage, estimated delivery and support terms on the seller’s listing. |
+
+### [Platform accounts and promotion](https://mbotj.com/en/#catalog-platform-accounts)
+
+Platform accounts are preview only. Select a platform to check what is delivered, the inspection window and transaction terms.
+
+[Facebook](https://mbotj.com/en/#rule-facebook-account) · [TikTok](https://mbotj.com/en/#rule-tiktok-account) · [Instagram](https://mbotj.com/en/#rule-instagram-account) · [Threads](https://mbotj.com/en/#rule-threads-account) · [X / Twitter](https://mbotj.com/en/#rule-x-account) · [Discord](https://mbotj.com/en/#rule-discord-account) · [LinkedIn](https://mbotj.com/en/#rule-linkedin-account) · [Email accounts](https://mbotj.com/en/#rule-email-account) · [Apple ID](https://mbotj.com/en/#rule-apple-id)
+
+Promotion options vary by platform and target. Check the current list in the shop.
+
+[Telegram · TikTok · Instagram · YouTube · Facebook · X · WhatsApp · LinkedIn · Discord · Threads](https://mbotj.com/en/#service-traffic)
+
+### Tools
+
+Look up public addresses on 23 mainnets. Alert coverage is more limited. Check live USDT quotes, look up a Telegram UID or TON NFT, or use the calculator to check quantities and totals.
+
+### Popular questions
+
+- [Premium or Stars as a gift?](https://mbotj.com/en/help/telegram-premium-stars/)
+- [Which travel eSIM should I choose?](https://mbotj.com/en/help/choose-travel-esim/)
+- [Where are my number and data balance?](https://mbotj.com/en/help/esim-number/)
+- [Why is my eSIM offline?](https://mbotj.com/en/help/esim-no-data/)
+- [Why is a paid order pending?](https://mbotj.com/en/help/order-pending/)
+- [Why did I miss an address alert?](https://mbotj.com/en/help/address-alerts/)
+- [How do I start my own Telegram shop?](https://mbotj.com/en/help/open-telegram-store/)
 
 ## How to buy and track an order
 
-1. Start [@MbotjApp](https://t.me/MbotjApp), choose a language and select a product. Stock and prices can vary by shop.
+1. Start [@mbotjbot](https://t.me/mbotjbot), choose a language and select a product. Stock and prices can vary by shop.
 2. Read the item’s terms. If you need to [top up](https://mbotj.com/en/#payments), match the network, address and exact amount on the current order. If the status is unclear, check the original order before paying again.
 3. Return to the same bot and open your orders in the personal menu. Verify the delivery promptly and report any discrepancy within the stated time limit.
 
-<p align="center"><strong><a href="https://mbotj.com/en/">Visit website</a> &nbsp; · &nbsp; <a href="https://t.me/MbotjApp">Open shop</a></strong></p>
+<p align="center"><strong><a href="https://mbotj.com/en/">Visit website</a> &nbsp; · &nbsp; <a href="https://t.me/mbotjbot">Open shop</a></strong></p>
 
 <p align="center">
   <a href="images/desktop.png"><img width="74%" src="images/desktop.png" alt="MBOTJ · Desktop"></a>

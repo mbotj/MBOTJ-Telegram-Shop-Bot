@@ -7,39 +7,68 @@
 <p align="center">
   <a href="https://mbotj.com/hi/"><img src="images/website.svg" width="44%" alt="वेबसाइट · mbotj.com"></a>
   &nbsp;
-  <a href="https://t.me/MbotjApp"><img src="images/shop.svg" width="44%" alt="स्टोर खोलें · @MbotjApp"></a>
+  <a href="https://t.me/mbotjbot"><img src="images/shop.svg" width="44%" alt="स्टोर खोलें · @mbotjbot"></a>
 </p>
 
 <p align="center">
   <a href="https://mbotj.com/hi/#catalog">उत्पाद सूची</a> · <a href="https://mbotj.com/hi/#knowledge-help">गाइड</a> · <a href="https://mbotj.com/hi/#rules">नियम</a> · <a href="https://mbotj.com/hi/#supplier">साझेदारी</a>
 </p>
 
-## उत्पाद और सेवाएँ
+## उत्पाद, प्लान और खरीदारी की गाइड
 
-विवरण के लिए उत्पाद का नाम चुनें। स्टोर बॉट में स्टॉक, कीमत और अपने क्षेत्र में उपलब्धता जाँचें।
+विवरण के लिए उत्पाद चुनें। यहाँ दिए गए प्लान उदाहरण हैं। कवरेज, उपलब्धता और अंतिम कीमत स्टोर बॉट में जाँचें।
 
-| उत्पाद | खरीदने से पहले |
+| उत्पाद | उपयोग और चुनाव |
 | --- | --- |
-| [Telegram Premium सदस्यता](https://mbotj.com/hi/#service-membership) | अपने लिए या किसी दोस्त के लिए 3, 6 या 12 महीने का प्लान चुनें और यूज़रनेम जाँचें। |
-| [Telegram Stars](https://mbotj.com/hi/#service-stars) | खरीदने से पहले पाने वाले का खाता, स्टार्स की संख्या और कुल कीमत मिलाएँ। |
-| [यात्रा के लिए eSIM](https://mbotj.com/hi/#service-esim) | गंतव्य, डेटा और वैधता की तुलना करें। फ़ोन में eSIM का समर्थन और प्लान शुरू होने का समय जाँचें। |
-| [TRON एनर्जी किराये पर](https://mbotj.com/hi/#service-energy) | समय या लेनदेन की संख्या के हिसाब से प्लान देखें। पाने वाले का पता और अवधि जाँचें। |
-| [वॉलेट पते के अलर्ट](https://mbotj.com/hi/#service-monitor) | ट्रांसफ़र की सूचना पाने के लिए नेटवर्क, एसेट और राशि की सीमा चुनें। |
-| [टोकन एक्सचेंज](https://mbotj.com/hi/#service-exchange) | कौन सा टोकन देकर क्या मिलेगा, नेटवर्क, दर और अनुमानित राशि जाँचें। |
-| [Telegram खाते](https://mbotj.com/hi/#service-telegram) | Telegram1 और Telegram2 के क्षेत्र, डिलीवरी के फ़ॉर्मैट और जाँच की समय सीमा की तुलना करें। |
-| [SMS सेवा](https://mbotj.com/hi/#service-sms) | क्षेत्र और उपयोग की पाबंदियाँ, नंबर का प्रकार और वैधता देखें। |
-| [प्रॉक्सी IP](https://mbotj.com/hi/#catalog-proxy-ip) | केवल पूर्वावलोकन। क्षेत्र और अवधि के अनुसार निजी या साझा IPv4, IPv6 और Telegram प्रॉक्सी की तुलना करें। |
-| [सोशल मीडिया प्रचार](https://mbotj.com/hi/#service-traffic) | Telegram, TikTok, Instagram और अन्य प्लेटफ़ॉर्म के लिए लिंक और डिलीवरी की शर्तें जाँचें। |
-| [प्लेटफ़ॉर्म खाते](https://mbotj.com/hi/#catalog-platform-accounts) | केवल पूर्वावलोकन। सोशल मीडिया, ईमेल और Apple ID की डिलीवरी और जाँच की शर्तें पढ़ें। |
-| [स्टोर के उत्पाद](https://mbotj.com/hi/#service-store) | कोड, फ़ाइल या भौतिक सामान की डिलीवरी और समस्या बताने की समय सीमा देखें। |
+| [Telegram Premium](https://mbotj.com/hi/#service-membership) | अपने लिए या उपहार में 3, 6 या 12 महीने की सदस्यता लें। भुगतान से पहले पाने वाले का यूज़रनेम और प्रोफ़ाइल जाँचें। फिर उसी खाते में सदस्यता की स्थिति देखें। |
+| [Telegram Stars](https://mbotj.com/hi/#service-stars) | Telegram में डिजिटल सामग्री के भुगतान के लिए स्टार्स लें। जैसे 50, 100, 250 या 500 स्टार्स। पाने वाला खाता, कुल कीमत और बाद में स्टार्स का बैलेंस जाँचें। |
+| [सिर्फ़ डेटा वाली eSIM](https://mbotj.com/hi/#service-esim) | मैप, चैट और इंटरनेट के लिए 3 दिन के 3 GB और 30 दिन के 15 GB जैसे प्लान देखें। हांगकांग और मकाओ की यात्रा में दोनों जगहों की कवरेज जाँचें। |
+| [नंबर वाली eSIM](https://mbotj.com/hi/#service-esim) | नंबर का क्षेत्र और कॉल व SMS की सुविधा देखें। हर सेवा का वेरिफ़िकेशन संदेश मिलने की गारंटी नहीं है। |
+| [रिचार्ज वाली eSIM](https://mbotj.com/hi/#service-esim) | लंबी यात्रा के लिए 90, 180 और 365 दिन के विकल्प देखें। पता करें कि उसी लाइन पर रिचार्ज हो सकता है या नहीं। मूल स्टोर में नंबर और बचा हुआ डेटा देखें। |
+| [TRON एनर्जी का छोटा प्लान](https://mbotj.com/hi/#service-energy) | थोड़ी देर के लिए 15 मिनट या 1 घंटे का किराया देखें। पता, एनर्जी की मात्रा और शुरू होने का समय जाँचें। |
+| [समय या लेनदेन के अनुसार एनर्जी](https://mbotj.com/hi/#service-energy) | बार-बार इस्तेमाल के लिए 24 घंटे, 72 घंटे या 30 दिन की तुलना करें। लेनदेन वाले प्लान में संख्या, हर बार की सीमा और बची हुई इकाइयों की वैधता देखें। |
+| [TRX एक्सचेंज](https://mbotj.com/hi/#service-exchange) | TRON नेटवर्क के लिए। एक्सचेंज की दिशा, प्राप्ति का नेटवर्क और मिलने वाली TRX राशि जाँचें। |
+| [GRAM एक्सचेंज](https://mbotj.com/hi/#service-exchange) | TON नेटवर्क के लिए। टोकन और पाने वाले का पता जाँचें और नतीजा मूल ऑर्डर में देखें। |
+| [वॉलेट पते के अलर्ट](https://mbotj.com/hi/#service-monitor) | आने या जाने वाले ट्रांसफ़र के लिए प्लान चुनें। सार्वजनिक पता जोड़ें और एसेट व राशि की सीमा तय करें। सिर्फ़ मेल खाने वाली नई गतिविधि की सूचना मिलेगी। |
+| [Telegram1 खाते](https://mbotj.com/hi/#service-telegram) | देश, फ़ोन कोड, खाते की उम्र, सदस्यता, मिलने वाली फ़ाइलें और जाँच की समय सीमा देखें। |
+| [Telegram2 खाते](https://mbotj.com/hi/#service-telegram) | Telegram खातों की दूसरी सूची। एक ही क्षेत्र के फ़ॉर्मैट और शर्तों की तुलना करें। अंक सूची का है, खाते की रेटिंग का नहीं। |
+| [SMS सेवा](https://mbotj.com/hi/#service-sms) | देश, सेवा और अवधि चुनें। «मेरे नंबर» में संदेश देखें। उम्र, क्षेत्र और उपयोग की पाबंदियाँ जाँचें। |
+| [प्रॉक्सी IP](https://mbotj.com/hi/#catalog-proxy-ip) | केवल पूर्वावलोकन। निजी या साझा IPv4, IPv6 और Telegram प्रॉक्सी के ऐप, प्रोटोकॉल, क्षेत्र, पहुँच और अवधि की तुलना करें। |
+| [सोशल मीडिया प्रचार](https://mbotj.com/hi/#service-traffic) | देखें कि सेवा चैनल, प्रोफ़ाइल या पोस्ट के लिए है। मापदंड, मात्रा और समय जाँचें। केवल अधिकृत सार्वजनिक लिंक दें। |
+| [डिजिटल उत्पाद](https://mbotj.com/hi/#service-store) | कोड, टेक्स्ट और फ़ाइलें ऑर्डर में मिलती हैं। मूल स्टोर का डिलीवरी संदेश खोलकर संख्या और निर्देश देखें। |
+| [भौतिक सामान](https://mbotj.com/hi/#service-store) | उत्पाद के विवरण में शिपिंग क्षेत्र, अनुमानित समय और बिक्री के बाद की शर्तें देखें। |
+
+### [प्लेटफ़ॉर्म खाते और प्रचार](https://mbotj.com/hi/#catalog-platform-accounts)
+
+खाते केवल पूर्वावलोकन के लिए हैं। क्या मिलेगा, जाँच का समय और खरीद की शर्तें देखने के लिए प्लेटफ़ॉर्म चुनें।
+
+[Facebook](https://mbotj.com/hi/#rule-facebook-account) · [TikTok](https://mbotj.com/hi/#rule-tiktok-account) · [Instagram](https://mbotj.com/hi/#rule-instagram-account) · [Threads](https://mbotj.com/hi/#rule-threads-account) · [X / Twitter](https://mbotj.com/hi/#rule-x-account) · [Discord](https://mbotj.com/hi/#rule-discord-account) · [LinkedIn](https://mbotj.com/hi/#rule-linkedin-account) · [ईमेल खाते](https://mbotj.com/hi/#rule-email-account) · [Apple ID](https://mbotj.com/hi/#rule-apple-id)
+
+प्रचार के विकल्प प्लेटफ़ॉर्म और लिंक के प्रकार पर निर्भर हैं। मौजूदा सूची स्टोर में देखें।
+
+[Telegram · TikTok · Instagram · YouTube · Facebook · X · WhatsApp · LinkedIn · Discord · Threads](https://mbotj.com/hi/#service-traffic)
+
+### उपयोगी टूल
+
+23 मेननेट पर सार्वजनिक पते खोज सकते हैं। उनमें से कुछ पर ही अलर्ट मिलते हैं। USDT के भाव, Telegram UID और TON NFT की जानकारी देखें। कैलकुलेटर से मात्रा और कुल कीमत जाँचें।
+
+### खरीदारी के सवाल
+
+- [उपहार में Premium दें या Stars?](https://mbotj.com/hi/help/telegram-premium-stars/)
+- [यात्रा के लिए कौन सी eSIM चुनें?](https://mbotj.com/hi/help/choose-travel-esim/)
+- [नंबर और बचा डेटा कैसे देखें?](https://mbotj.com/hi/help/esim-number/)
+- [eSIM पर इंटरनेट क्यों नहीं चल रहा?](https://mbotj.com/hi/help/esim-no-data/)
+- [भुगतान के बाद ऑर्डर लंबित क्यों है?](https://mbotj.com/hi/help/order-pending/)
+- [पते का अलर्ट क्यों नहीं आया?](https://mbotj.com/hi/help/address-alerts/)
+- [Telegram पर अपना स्टोर कैसे खोलें?](https://mbotj.com/hi/help/open-telegram-store/)
 
 ## खरीदारी और ऑर्डर की स्थिति
 
-1. [@MbotjApp](https://t.me/MbotjApp) में **Start** दबाएँ। भाषा चुनें और उत्पाद खोजें। हर स्टोर का स्टॉक और कीमत अलग हो सकते हैं।
+1. [@mbotjbot](https://t.me/mbotjbot) में **Start** दबाएँ। भाषा चुनें और उत्पाद खोजें। हर स्टोर का स्टॉक और कीमत अलग हो सकते हैं।
 2. उत्पाद के नियम पढ़ें। [बैलेंस जोड़ते समय](https://mbotj.com/hi/#payments) मौजूदा ऑर्डर में दिया गया नेटवर्क, पता और सटीक राशि मिलाएँ। स्थिति स्पष्ट न हो तो दोबारा भुगतान करने से पहले वही ऑर्डर जाँचें।
 3. उसी बॉट के निजी मेन्यू में अपने ऑर्डर खोलें। डिलीवरी मिलते ही विवरण जाँचें और तय समय के अंदर समस्या बताएँ।
 
-<p align="center"><strong><a href="https://mbotj.com/hi/">वेबसाइट</a> &nbsp; · &nbsp; <a href="https://t.me/MbotjApp">स्टोर खोलें</a></strong></p>
+<p align="center"><strong><a href="https://mbotj.com/hi/">वेबसाइट</a> &nbsp; · &nbsp; <a href="https://t.me/mbotjbot">स्टोर खोलें</a></strong></p>
 
 <p align="center">
   <a href="images/desktop.png"><img width="74%" src="images/desktop.png" alt="MBOTJ · कंप्यूटर"></a>
