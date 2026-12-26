@@ -5,9 +5,9 @@
 <p align="center" dir="rtl">اشترِ اشتراك تيليجرام بريميوم أو النجوم أو شريحة eSIM للسفر، أو افتح متجرًا ببوت خاص بك.</p>
 
 <p align="center">
-  <a href="https://mbotj.com/ar/"><img src="images/website.svg" width="44%" alt="الموقع الرسمي · mbotj.com"></a>
-  &nbsp;
-  <a href="https://t.me/mbotjbot"><img src="images/shop.svg" width="44%" alt="افتح المتجر · @mbotjbot"></a>
+  <strong>🌐 <a href="https://mbotj.com/ar/">mbotj.com</a></strong>
+  &nbsp; · &nbsp;
+  <strong>🛍️ <a href="https://t.me/mbotjbot">افتح المتجر · @mbotjbot</a></strong>
 </p>
 
 <p align="center" dir="rtl">

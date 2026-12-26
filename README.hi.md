@@ -5,9 +5,9 @@
 <p align="center">Telegram Premium, Stars या यात्रा के लिए eSIM खरीदें या अपने Telegram बॉट से स्टोर चलाएँ।</p>
 
 <p align="center">
-  <a href="https://mbotj.com/hi/"><img src="images/website.svg" width="44%" alt="वेबसाइट · mbotj.com"></a>
-  &nbsp;
-  <a href="https://t.me/mbotjbot"><img src="images/shop.svg" width="44%" alt="स्टोर खोलें · @mbotjbot"></a>
+  <strong>🌐 <a href="https://mbotj.com/hi/">mbotj.com</a></strong>
+  &nbsp; · &nbsp;
+  <strong>🛍️ <a href="https://t.me/mbotjbot">स्टोर खोलें · @mbotjbot</a></strong>
 </p>
 
 <p align="center">

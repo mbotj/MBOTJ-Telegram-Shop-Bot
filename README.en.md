@@ -5,9 +5,9 @@
 <p align="center">Buy Telegram Premium, Stars or a travel eSIM, or open your own Telegram shop.</p>
 
 <p align="center">
-  <a href="https://mbotj.com/en/"><img src="images/website.svg" width="44%" alt="Visit website · mbotj.com"></a>
-  &nbsp;
-  <a href="https://t.me/mbotjbot"><img src="images/shop.svg" width="44%" alt="Open shop · @mbotjbot"></a>
+  <strong>🌐 <a href="https://mbotj.com/en/">mbotj.com</a></strong>
+  &nbsp; · &nbsp;
+  <strong>🛍️ <a href="https://t.me/mbotjbot">Open shop · @mbotjbot</a></strong>
 </p>
 
 <p align="center">

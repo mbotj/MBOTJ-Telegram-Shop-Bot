@@ -5,9 +5,9 @@
 <p align="center">用 Telegram 商店机器人选购会员、Stars 和旅行 eSIM，也可以自己开店。</p>
 
 <p align="center">
-  <a href="https://mbotj.com/"><img src="images/website.svg" width="44%" alt="浏览官网 · mbotj.com"></a>
-  &nbsp;
-  <a href="https://t.me/mbotjbot"><img src="images/shop.svg" width="44%" alt="进入商店 · @mbotjbot"></a>
+  <strong>🌐 <a href="https://mbotj.com/">mbotj.com</a></strong>
+  &nbsp; · &nbsp;
+  <strong>🛍️ <a href="https://t.me/mbotjbot">进入商店 · @mbotjbot</a></strong>
 </p>
 
 <p align="center">

@@ -5,9 +5,9 @@
 <p align="center">Compra Telegram Premium, Stars o una eSIM de viaje, o abre una tienda con tu propio bot.</p>
 
 <p align="center">
-  <a href="https://mbotj.com/es/"><img src="images/website.svg" width="44%" alt="Sitio web · mbotj.com"></a>
-  &nbsp;
-  <a href="https://t.me/mbotjbot"><img src="images/shop.svg" width="44%" alt="Abrir tienda · @mbotjbot"></a>
+  <strong>🌐 <a href="https://mbotj.com/es/">mbotj.com</a></strong>
+  &nbsp; · &nbsp;
+  <strong>🛍️ <a href="https://t.me/mbotjbot">Abrir tienda · @mbotjbot</a></strong>
 </p>
 
 <p align="center">
