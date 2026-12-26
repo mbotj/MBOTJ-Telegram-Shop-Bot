@@ -1,25 +1,52 @@
-# دليل متجر MBOTJ على تيليجرام
+<h1 align="center" dir="rtl">دليل متجر MBOTJ على تيليجرام</h1>
 
-[简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md)
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a> · <strong>العربية</strong> · <a href="README.hi.md">हिन्दी</a></p>
 
-اشترِ اشتراك تيليجرام بريميوم أو النجوم أو شريحة سفر إلكترونية وتابع التسليم من المحادثة نفسها. ويمكنك فتح متجر ببوت خاص بك واختيار المنتجات وتحديد أسعارها.
+<p align="center" dir="rtl">اشترِ اشتراك تيليجرام بريميوم أو النجوم أو شريحة eSIM للسفر، أو افتح متجرًا ببوت خاص بك.</p>
 
-**[افتح المتجر](https://t.me/MbotjApp)** · [الموقع](https://mbotj.com/ar/) · [المنتجات](https://mbotj.com/ar/#catalog) · [التعاون التجاري](https://mbotj.com/ar/#supplier)
+<p align="center">
+  <a href="https://mbotj.com/ar/"><img src="images/website.svg" width="44%" alt="الموقع الرسمي · mbotj.com"></a>
+  &nbsp;
+  <a href="https://t.me/MbotjApp"><img src="images/shop.svg" width="44%" alt="افتح المتجر · @MbotjApp"></a>
+</p>
 
-[واجهة الحاسوب](images/desktop.png) · [واجهة الهاتف](images/mobile.png) · [شروط الشراء](https://mbotj.com/ar/#rules)
+<p align="center" dir="rtl">
+  <a href="https://mbotj.com/ar/#catalog">المنتجات</a> · <a href="https://mbotj.com/ar/#knowledge-help">مركز المعرفة</a> · <a href="https://mbotj.com/ar/#rules">شروط الشراء</a> · <a href="https://mbotj.com/ar/#supplier">الشراكات</a>
+</p>
 
-## قبل تأكيد الطلب
+<div dir="rtl">
 
-| المنتج | ما الذي يجب التحقق منه؟ |
-| --- | --- |
-| تيليجرام بريميوم | اسم المستخدم الدقيق للمستلم ومدة الاشتراك. قد يتشابه الاسم الظاهر بين عدة أشخاص. |
-| نجوم تيليجرام | حساب المستلم وعدد النجوم والسعر الإجمالي. |
-| شريحة السفر الإلكترونية (eSIM) | دعم الهاتف للشريحة وبلد التغطية وحجم البيانات وموعد بدء الصلاحية. |
-| خدمات أخرى | التوفر في منطقتك وطريقة التسليم والمهلة المحددة للإبلاغ عن مشكلة. |
+## المنتجات والخدمات
+
+اختر اسم المنتج للاطّلاع على التفاصيل. تحقّق من المخزون والسعر والتوفر في منطقتك داخل بوت المتجر.
+
+| المنتج | قبل الشراء |
+| ---: | ---: |
+| [اشتراك Telegram Premium](https://mbotj.com/ar/#service-membership) | اختر اشتراكًا لك أو لصديق لمدة 3 أو 6 أو 12 شهرًا وتحقق من اسم المستخدم. |
+| [نجوم Telegram Stars](https://mbotj.com/ar/#service-stars) | تأكد من حساب المستلم وعدد النجوم والسعر الإجمالي قبل الشراء. |
+| [باقات eSIM للسفر](https://mbotj.com/ar/#service-esim) | قارن الوجهة وحجم البيانات ومدة الصلاحية. تأكد من توافق جهازك وموعد تفعيل الباقة. |
+| [تأجير طاقة TRON](https://mbotj.com/ar/#service-energy) | قارن خيارات التأجير حسب المدة أو عدد المعاملات وتأكد من عنوان الاستلام والمدة. |
+| [تنبيهات التحويلات](https://mbotj.com/ar/#service-monitor) | حدد الشبكة والأصل ونطاق المبالغ لتلقي إشعارات التحويل على العنوان. |
+| [تبديل الرموز الرقمية](https://mbotj.com/ar/#service-exchange) | راجع اتجاه التبديل والشبكة والسعر والكمية المتوقعة. |
+| [حسابات تيليجرام](https://mbotj.com/ar/#service-telegram) | قارن المناطق وصيغ التسليم ومهلة الفحص في Telegram1 وTelegram2. |
+| [استقبال الرسائل النصية SMS](https://mbotj.com/ar/#service-sms) | راجع قيود المنطقة والاستخدام ونوع الرقم وصلاحيته. |
+| [عناوين بروكسي IP](https://mbotj.com/ar/#catalog-proxy-ip) | للمعاينة فقط. قارن بين IPv4 المخصص والمشترك وIPv6 وبروكسي تيليجرام حسب المنطقة والمدة. |
+| [الترويج عبر منصات التواصل](https://mbotj.com/ar/#service-traffic) | تحقق من الرابط المستهدف وشروط التسليم على تيليجرام وتيك توك وإنستغرام وغيرها. |
+| [حسابات المنصات](https://mbotj.com/ar/#catalog-platform-accounts) | للمعاينة فقط. راجع شروط التسليم والفحص لحسابات التواصل والبريد الإلكتروني وحسابات Apple ID. |
+| [منتجات المتجر](https://mbotj.com/ar/#service-store) | اطّلع على طريقة تسليم الرموز والملفات والسلع المادية والمهلة المحددة للإبلاغ عن مشكلة. |
+
+## كيفية الشراء ومتابعة الطلب
 
 1. افتح [بوت المتجر](https://t.me/MbotjApp) واضغط «بدء»، ثم اختر اللغة وابحث عن المنتج. قد يختلف السعر والمخزون من متجر لآخر.
 2. راجع الشروط. عند [شحن الرصيد](https://mbotj.com/ar/#payments) طابق الشبكة والعنوان والمبلغ الدقيق مع بيانات الطلب الحالي. إذا لم تتغير الحالة فتحقق من الطلب قبل الدفع مجددًا.
 3. افتح طلباتك من القائمة الشخصية في البوت نفسه. تحقق من التسليم وأبلغ عن أي اختلاف ضمن المهلة المحددة.
+
+<p align="center"><strong><a href="https://mbotj.com/ar/">الموقع الرسمي</a> &nbsp; · &nbsp; <a href="https://t.me/MbotjApp">افتح المتجر</a></strong></p>
+
+<p align="center">
+  <a href="images/desktop.png"><img width="74%" src="images/desktop.png" alt="MBOTJ · الحاسوب"></a>
+  <a href="images/mobile.png"><img width="19.2%" src="images/mobile.png" alt="MBOTJ · الهاتف"></a>
+</p>
 
 ## افتح متجرك
 
@@ -48,3 +75,5 @@
 في 26 ديسمبر 2026 نشرنا أدلة الشراء وفتح المتجر والتعاون بخمس لغات. تابع [تحديثات المنصة](https://mbotj.com/ar/#updates).
 
 يضم هذا المستودع الأدلة وصور الواجهة فقط. تعمل MBOTJ بشكل مستقل عن تيليجرام. جميع الحقوق محفوظة © MBOTJ.
+
+</div>

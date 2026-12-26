@@ -1,25 +1,50 @@
-# MBOTJ · Telegram पर डिजिटल स्टोर
+<h1 align="center">MBOTJ · Telegram पर डिजिटल स्टोर</h1>
 
-[简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md)
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.ar.md">العربية</a> · <strong>हिन्दी</strong></p>
 
-Telegram Premium, Stars या यात्रा के लिए eSIM खरीदें और उसी चैट में डिलीवरी की स्थिति देखें। अपने बॉट से स्टोर भी चला सकते हैं और उत्पाद व कीमतें खुद चुन सकते हैं।
+<p align="center">Telegram Premium, Stars या यात्रा के लिए eSIM खरीदें या अपने Telegram बॉट से स्टोर चलाएँ।</p>
 
-**[स्टोर खोलें](https://t.me/MbotjApp)** · [वेबसाइट](https://mbotj.com/hi/) · [उत्पाद सूची](https://mbotj.com/hi/#catalog) · [व्यावसायिक साझेदारी](https://mbotj.com/hi/#supplier)
+<p align="center">
+  <a href="https://mbotj.com/hi/"><img src="images/website.svg" width="44%" alt="वेबसाइट · mbotj.com"></a>
+  &nbsp;
+  <a href="https://t.me/MbotjApp"><img src="images/shop.svg" width="44%" alt="स्टोर खोलें · @MbotjApp"></a>
+</p>
 
-[कंप्यूटर पर स्टोर](images/desktop.png) · [मोबाइल पर स्टोर](images/mobile.png) · [लेनदेन के नियम](https://mbotj.com/hi/#rules)
+<p align="center">
+  <a href="https://mbotj.com/hi/#catalog">उत्पाद सूची</a> · <a href="https://mbotj.com/hi/#knowledge-help">गाइड</a> · <a href="https://mbotj.com/hi/#rules">नियम</a> · <a href="https://mbotj.com/hi/#supplier">साझेदारी</a>
+</p>
 
-## खरीदने से पहले
+## उत्पाद और सेवाएँ
 
-| उत्पाद | क्या जाँचें |
+विवरण के लिए उत्पाद का नाम चुनें। स्टोर बॉट में स्टॉक, कीमत और अपने क्षेत्र में उपलब्धता जाँचें।
+
+| उत्पाद | खरीदने से पहले |
 | --- | --- |
-| Telegram Premium | सही यूज़रनेम और सदस्यता की अवधि। एक जैसा नाम कई लोगों का हो सकता है। |
-| Telegram Stars | प्राप्तकर्ता का खाता, Stars की संख्या और कुल कीमत। |
-| यात्रा के लिए eSIM | फ़ोन में eSIM की सुविधा, गंतव्य पर कवरेज, डेटा की मात्रा और वैधता शुरू होने का समय। |
-| अन्य सेवाएँ | आपके क्षेत्र में उपलब्धता, डिलीवरी का तरीका और समस्या बताने की समय सीमा। |
+| [Telegram Premium सदस्यता](https://mbotj.com/hi/#service-membership) | अपने लिए या किसी दोस्त के लिए 3, 6 या 12 महीने का प्लान चुनें और यूज़रनेम जाँचें। |
+| [Telegram Stars](https://mbotj.com/hi/#service-stars) | खरीदने से पहले पाने वाले का खाता, स्टार्स की संख्या और कुल कीमत मिलाएँ। |
+| [यात्रा के लिए eSIM](https://mbotj.com/hi/#service-esim) | गंतव्य, डेटा और वैधता की तुलना करें। फ़ोन में eSIM का समर्थन और प्लान शुरू होने का समय जाँचें। |
+| [TRON एनर्जी किराये पर](https://mbotj.com/hi/#service-energy) | समय या लेनदेन की संख्या के हिसाब से प्लान देखें। पाने वाले का पता और अवधि जाँचें। |
+| [वॉलेट पते के अलर्ट](https://mbotj.com/hi/#service-monitor) | ट्रांसफ़र की सूचना पाने के लिए नेटवर्क, एसेट और राशि की सीमा चुनें। |
+| [टोकन एक्सचेंज](https://mbotj.com/hi/#service-exchange) | कौन सा टोकन देकर क्या मिलेगा, नेटवर्क, दर और अनुमानित राशि जाँचें। |
+| [Telegram खाते](https://mbotj.com/hi/#service-telegram) | Telegram1 और Telegram2 के क्षेत्र, डिलीवरी के फ़ॉर्मैट और जाँच की समय सीमा की तुलना करें। |
+| [SMS सेवा](https://mbotj.com/hi/#service-sms) | क्षेत्र और उपयोग की पाबंदियाँ, नंबर का प्रकार और वैधता देखें। |
+| [प्रॉक्सी IP](https://mbotj.com/hi/#catalog-proxy-ip) | केवल पूर्वावलोकन। क्षेत्र और अवधि के अनुसार निजी या साझा IPv4, IPv6 और Telegram प्रॉक्सी की तुलना करें। |
+| [सोशल मीडिया प्रचार](https://mbotj.com/hi/#service-traffic) | Telegram, TikTok, Instagram और अन्य प्लेटफ़ॉर्म के लिए लिंक और डिलीवरी की शर्तें जाँचें। |
+| [प्लेटफ़ॉर्म खाते](https://mbotj.com/hi/#catalog-platform-accounts) | केवल पूर्वावलोकन। सोशल मीडिया, ईमेल और Apple ID की डिलीवरी और जाँच की शर्तें पढ़ें। |
+| [स्टोर के उत्पाद](https://mbotj.com/hi/#service-store) | कोड, फ़ाइल या भौतिक सामान की डिलीवरी और समस्या बताने की समय सीमा देखें। |
+
+## खरीदारी और ऑर्डर की स्थिति
 
 1. [@MbotjApp](https://t.me/MbotjApp) में **Start** दबाएँ। भाषा चुनें और उत्पाद खोजें। हर स्टोर का स्टॉक और कीमत अलग हो सकते हैं।
 2. उत्पाद के नियम पढ़ें। [बैलेंस जोड़ते समय](https://mbotj.com/hi/#payments) मौजूदा ऑर्डर में दिया गया नेटवर्क, पता और सटीक राशि मिलाएँ। स्थिति स्पष्ट न हो तो दोबारा भुगतान करने से पहले वही ऑर्डर जाँचें।
 3. उसी बॉट के निजी मेन्यू में अपने ऑर्डर खोलें। डिलीवरी मिलते ही विवरण जाँचें और तय समय के अंदर समस्या बताएँ।
+
+<p align="center"><strong><a href="https://mbotj.com/hi/">वेबसाइट</a> &nbsp; · &nbsp; <a href="https://t.me/MbotjApp">स्टोर खोलें</a></strong></p>
+
+<p align="center">
+  <a href="images/desktop.png"><img width="74%" src="images/desktop.png" alt="MBOTJ · कंप्यूटर"></a>
+  <a href="images/mobile.png"><img width="19.2%" src="images/mobile.png" alt="MBOTJ · मोबाइल"></a>
+</p>
 
 ## अपना स्टोर कैसे बनाएँ
 

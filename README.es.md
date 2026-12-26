@@ -1,25 +1,50 @@
-# MBOTJ · Tienda en Telegram
+<h1 align="center">MBOTJ · Tienda en Telegram</h1>
 
-[简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md)
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <strong>Español</strong> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a></p>
 
-Compra Telegram Premium, Stars o una eSIM de viaje y sigue la entrega en el chat. También puedes abrir una tienda con tu propio bot y elegir qué vender y a qué precio.
+<p align="center">Compra Telegram Premium, Stars o una eSIM de viaje, o abre una tienda con tu propio bot.</p>
 
-**[Entrar en la tienda](https://t.me/MbotjApp)** · [Sitio web](https://mbotj.com/es/) · [Catálogo](https://mbotj.com/es/#catalog) · [Colaboraciones](https://mbotj.com/es/#supplier)
+<p align="center">
+  <a href="https://mbotj.com/es/"><img src="images/website.svg" width="44%" alt="Sitio web · mbotj.com"></a>
+  &nbsp;
+  <a href="https://t.me/MbotjApp"><img src="images/shop.svg" width="44%" alt="Abrir tienda · @MbotjApp"></a>
+</p>
 
-[Vista de escritorio](images/desktop.png) · [Vista móvil](images/mobile.png) · [Condiciones](https://mbotj.com/es/#rules)
+<p align="center">
+  <a href="https://mbotj.com/es/#catalog">Catálogo</a> · <a href="https://mbotj.com/es/#knowledge-help">Guías</a> · <a href="https://mbotj.com/es/#rules">Condiciones</a> · <a href="https://mbotj.com/es/#supplier">Colaboraciones</a>
+</p>
 
-## Antes de comprar
+## Productos y servicios
 
-| Producto | Qué comprobar |
+Elige un producto para ver su ficha. Confirma existencias, precio y disponibilidad en tu región en el bot de la tienda.
+
+| Producto | Antes de comprar |
 | --- | --- |
-| Telegram Premium | El nombre de usuario exacto del destinatario y la duración. El nombre visible puede repetirse. |
-| Telegram Stars | La cuenta de destino, la cantidad de Stars y el precio total. |
-| eSIM de viaje | La compatibilidad del dispositivo, la cobertura, los datos incluidos y el inicio de la vigencia. |
-| Otros servicios | La disponibilidad en tu región, la forma de entrega y el plazo para comunicar incidencias. |
+| [Telegram Premium](https://mbotj.com/es/#service-membership) | Elige una suscripción de 3, 6 o 12 meses para ti o para regalar. Verifica el nombre de usuario. |
+| [Telegram Stars](https://mbotj.com/es/#service-stars) | Confirma el destinatario, la cantidad de estrellas y el precio total. |
+| [eSIM de viaje](https://mbotj.com/es/#service-esim) | Compara destino, datos y vigencia. Comprueba la compatibilidad del móvil y cuándo se activa el plan. |
+| [Alquiler de energía TRON](https://mbotj.com/es/#service-energy) | Compara las opciones por tiempo o por transacción. Revisa la dirección y la duración. |
+| [Alertas de transferencias](https://mbotj.com/es/#service-monitor) | Selecciona la red, el activo y el intervalo de importes para recibir avisos. |
+| [Cambio de tokens](https://mbotj.com/es/#service-exchange) | Revisa el sentido del cambio, la red, la cotización y la cantidad prevista. |
+| [Cuentas de Telegram](https://mbotj.com/es/#service-telegram) | Compara las regiones, los formatos de entrega y los plazos de revisión de Telegram1 y Telegram2. |
+| [Recepción de SMS](https://mbotj.com/es/#service-sms) | Consulta las restricciones de uso y de región, el tipo de número y su vigencia. |
+| [Proxy IP](https://mbotj.com/es/#catalog-proxy-ip) | Solo vista previa. Compara IPv4 dedicada o compartida, IPv6 y proxies de Telegram por región y duración. |
+| [Promoción en redes sociales](https://mbotj.com/es/#service-traffic) | Comprueba el enlace de destino y las condiciones de entrega en Telegram, TikTok, Instagram y otras redes. |
+| [Cuentas de plataformas](https://mbotj.com/es/#catalog-platform-accounts) | Solo vista previa. Consulta las condiciones de entrega y revisión de cuentas sociales, correo y Apple ID. |
+| [Productos de la tienda](https://mbotj.com/es/#service-store) | Consulta cómo se entregan los códigos, archivos o artículos físicos y el plazo para comunicar incidencias. |
+
+## Cómo comprar y seguir un pedido
 
 1. Inicia [@MbotjApp](https://t.me/MbotjApp), elige el idioma y busca el producto. El precio y las existencias dependen de cada tienda.
 2. Lee las condiciones. Si necesitas [recargar el saldo](https://mbotj.com/es/#payments), comprueba la red, la dirección y el importe exacto del pedido actual. Si el estado no cambia, consulta el pedido antes de volver a pagar.
 3. Abre tus pedidos en el menú personal del mismo bot. Verifica la entrega y comunica cualquier problema dentro del plazo indicado.
+
+<p align="center"><strong><a href="https://mbotj.com/es/">Sitio web</a> &nbsp; · &nbsp; <a href="https://t.me/MbotjApp">Abrir tienda</a></strong></p>
+
+<p align="center">
+  <a href="images/desktop.png"><img width="74%" src="images/desktop.png" alt="MBOTJ · Escritorio"></a>
+  <a href="images/mobile.png"><img width="19.2%" src="images/mobile.png" alt="MBOTJ · Móvil"></a>
+</p>
 
 ## Abre tu propia tienda
 
