@@ -1,8 +1,8 @@
-<h1 align="center">MBOTJ · Telegram 商店机器人</h1>
+<h1 align="center">MBOTJ · 电报商店</h1>
 
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a></p>
 
-<p align="center">选购 Telegram Premium、Stars 和旅行 eSIM，或用自己的 Telegram 机器人开店。</p>
+<p align="center">用 Telegram 商店机器人选购会员、Stars 和旅行 eSIM，也可以自己开店。</p>
 
 <p align="center">
   <a href="https://mbotj.com/"><img src="images/website.svg" width="44%" alt="浏览官网 · mbotj.com"></a>
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mbotj.com/#catalog">商品目录</a> · <a href="https://mbotj.com/#user-help">购买教程</a> · <a href="https://mbotj.com/#agent-help">代理开店</a> · <a href="https://mbotj.com/#knowledge-help">知识中心</a> · <a href="https://mbotj.com/#rules">交易规则</a> · <a href="https://mbotj.com/#supplier">商务合作</a>
+  <a href="https://mbotj.com/#catalog">商品目录</a> · <a href="https://mbotj.com/#user-help">购买教程</a> · <a href="https://mbotj.com/#agent-help">代理开店</a> · <a href="https://mbotj.com/#supplier">商务合作</a>
 </p>
 
 ## 商品与服务
@@ -20,9 +20,9 @@
 
 | 商品 | 下单前核对 |
 | --- | --- |
-| [Telegram Premium 会员](https://mbotj.com/#service-membership) | 为自己或好友开通 TG 会员。核对用户名，选择 3、6 或 12 个月。 |
-| [Telegram Stars 星币](https://mbotj.com/#service-stars) | 购买或赠送前，核对接收账号、星币数量和总价。 |
-| [全球 eSIM 流量套餐](https://mbotj.com/#service-esim) | 按旅行目的地、流量和有效期挑选。确认设备支持 eSIM，并查看何时开始计费。 |
+| [Telegram Premium&nbsp;会员](https://mbotj.com/#service-membership) | 为自己或好友开通 TG 会员。核对用户名，选择 3、6 或 12 个月。 |
+| [Telegram Stars&nbsp;星币](https://mbotj.com/#service-stars) | 购买或赠送前，核对接收账号、星币数量和总价。 |
+| [全球 eSIM 流量套餐](https://mbotj.com/#service-esim) | 按旅行目的地、流量和有效期挑选。确认设备支持 eSIM，并查看有效期从何时起算。 |
 | [TRON 能量租赁](https://mbotj.com/#service-energy) | 比较闪租、按时长和按笔数的方案，核对接收地址和可用时间。 |
 | [多链地址监听](https://mbotj.com/#service-monitor) | 设置转账提醒前，选好主网、资产和金额范围。 |
 | [代币兑换](https://mbotj.com/#service-exchange) | 核对兑换方向、网络、报价和预计到账数量。 |
@@ -36,8 +36,8 @@
 ## 如何购买和查看订单
 
 1. **进店。** 打开 [@MbotjApp](https://t.me/MbotjApp)，点击「启动」，选择语言，再搜索商品。各店库存和价格可能不同，以当前店铺的确认页为准。
-2. **付款。** 阅读商品的「交易规则」。如需[充值](https://mbotj.com/#payments)，只使用当次订单显示的网络、地址和精确金额。付款后若状态未更新，先查原单，避免重复付款。
-3. **验收。** 回到原机器人，在个人中心查看订单和交付记录。收到后及时核对账号、数量或套餐，按商品约定的时限反馈问题。
+2. **付款。** 阅读商品的[交易规则](https://mbotj.com/#rules)。如需[充值](https://mbotj.com/#payments)，只使用当次订单显示的网络、地址和精确金额。付款后若状态未更新，先查原单，避免重复付款。
+3. **验收。** 回到原机器人，在个人中心查看订单和交付记录。收到后及时核对账号、数量或套餐，遇到问题可先查[知识中心](https://mbotj.com/#knowledge-help)，并在约定时限内联系原店客服。
 
 <p align="center"><strong><a href="https://mbotj.com/">浏览官网</a> &nbsp; · &nbsp; <a href="https://t.me/MbotjApp">进入商店</a></strong></p>
 
