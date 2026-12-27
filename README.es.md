@@ -2,7 +2,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <strong>Español</strong> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a></p>
 
-<p align="center">Compra Telegram Premium, Stars o una eSIM de viaje, o abre una tienda con tu propio bot.</p>
+<p align="center">Compra Telegram Premium, Stars, impulsos de canal, eSIM de viaje y gas multired, o abre tu propia tienda.</p>
 
 <p align="center">
   <strong>🌐 <a href="https://mbotj.com/es/">mbotj.com</a></strong>
@@ -22,10 +22,12 @@ Elige un producto para ver los detalles. Los planes son ejemplos. Confirma cober
 | --- | --- |
 | [Telegram Premium](https://mbotj.com/es/#service-membership) | Activa una suscripción de 3, 6 o 12 meses para ti o para regalar. Verifica el @usuario y el perfil antes de pagar. Comprueba la suscripción en la cuenta de destino. |
 | [Telegram Stars](https://mbotj.com/es/#service-stars) | Sirven para pagar contenido digital en Telegram. Compara 50, 100, 250 o 500 estrellas. Confirma el destinatario y el total y revisa el saldo de Stars. |
+| [Impulsos de canal](https://mbotj.com/es/help/channel-boost/) | Indica el @usuario de un canal o grupo público y la cantidad de impulsos. Comprueba el precio por tramo. Si la entrega es parcial, se devuelve automáticamente la parte pendiente tras verificarla. |
 | [eSIM de datos](https://mbotj.com/es/#service-esim) | Para mapas, mensajes e internet móvil. Compara 3 GB para 3 días con 15 GB para 30 días. Si viajas por Hong Kong y Macao, comprueba que incluya ambos destinos. |
 | [eSIM con número](https://mbotj.com/es/#service-esim) | Si necesitas un número local, confirma la región y si admite llamadas y SMS. No todos los servicios envían códigos a todos los números. |
 | [eSIM recargable](https://mbotj.com/es/#service-esim) | Para estancias largas, compara planes de 90, 180 o 365 días y comprueba si puedes recargar la misma línea. Consulta el número y los datos restantes en la tienda original. |
 | [Alquiler rápido de energía TRON](https://mbotj.com/es/#service-energy) | Para un uso puntual, compara 15 minutos y 1 hora. Revisa la dirección, las unidades de energía y la hora de inicio. |
+| [Gas multired](https://mbotj.com/es/help/multichain-gas/) | Recarga la moneda nativa que cubre las comisiones de una red. Comprueba la red y el activo de la cartera antes de elegir la cantidad y revisar el total con comisiones. |
 | [Energía por tiempo o uso](https://mbotj.com/es/#service-energy) | Para uso frecuente, compara 24 horas, 72 horas y 30 días. En planes por operación comprueba la cantidad, el límite por uso y la caducidad. |
 | [Cambio de TRX](https://mbotj.com/es/#service-exchange) | En la red TRON. Comprueba el sentido del cambio, la red de destino y la cantidad prevista de TRX. |
 | [Cambio de GRAM](https://mbotj.com/es/#service-exchange) | En la red TON. Verifica el activo y la dirección de destino y consulta el resultado en el pedido original. |

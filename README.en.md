@@ -2,7 +2,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong> · <a href="README.es.md">Español</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a></p>
 
-<p align="center">Buy Telegram Premium, Stars or a travel eSIM, or open your own Telegram shop.</p>
+<p align="center">Shop for Telegram Premium, Stars, channel boosts, travel eSIMs and gas tokens, or open your own Telegram shop.</p>
 
 <p align="center">
   <strong>🌐 <a href="https://mbotj.com/en/">mbotj.com</a></strong>
@@ -22,10 +22,12 @@ Select a product for details. The options below are examples. Check coverage, st
 | --- | --- |
 | [Telegram Premium](https://mbotj.com/en/#service-membership) | Give yourself or a friend a 3, 6 or 12-month subscription. Verify the recipient’s @username and profile before paying, then check Premium status on that account. |
 | [Telegram Stars](https://mbotj.com/en/#service-stars) | Pay for digital content within Telegram. Compare quantities such as 50, 100, 250 or 500 Stars. Check the recipient, total price and resulting Stars balance. |
+| [Channel Boosts](https://mbotj.com/en/help/channel-boost/) | Boost a public Telegram channel or group. Enter its @username and the number of boosts, then check the tier price. Verified partial deliveries receive an automatic refund for the shortfall. |
 | [Data-only eSIM](https://mbotj.com/en/#service-esim) | For maps, messages and mobile internet. Compare 3 GB for 3 days with 15 GB for 30 days. For a trip to Hong Kong and Macao, check that both destinations are covered. |
 | [eSIM with a number](https://mbotj.com/en/#service-esim) | If you need a phone number, check its region and support for calls and SMS. Some services may not send verification messages to it. |
 | [Reloadable eSIM](https://mbotj.com/en/#service-esim) | For longer stays, compare 90, 180 or 365-day options. Check whether you can top up the same line. Look up your number and remaining data in the original shop. |
 | [TRON Energy flash rental](https://mbotj.com/en/#service-energy) | For a short window, compare 15-minute and 1-hour rentals. Check the address, units of Energy and start time. |
+| [Gas Tokens](https://mbotj.com/en/help/multichain-gas/) | Top up a network’s native token for transaction fees. Match the network and asset to your wallet, choose the amount and review the total including fees. |
 | [Timed or per-use Energy](https://mbotj.com/en/#service-energy) | For regular use, compare 24 hours, 72 hours or 30 days. For per-transaction plans, check the count, allowance per use and expiry of unused units. |
 | [TRX exchange](https://mbotj.com/en/#service-exchange) | For the TRON network. Check the swap direction, destination network and expected TRX amount. |
 | [GRAM exchange](https://mbotj.com/en/#service-exchange) | For the TON network. Verify the asset and destination, then check the result in the original order. |

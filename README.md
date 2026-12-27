@@ -2,7 +2,7 @@
 
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a></p>
 
-<p align="center">用 Telegram 商店机器人选购会员、Stars 和旅行 eSIM，也可以自己开店。</p>
+<p align="center">用 Telegram 商店机器人选购会员、Stars、频道助力、旅行 eSIM 和多链燃料，也可以自己开店。</p>
 
 <p align="center">
   <strong>🌐 <a href="https://mbotj.com/">mbotj.com</a></strong>
@@ -22,10 +22,12 @@
 | --- | --- |
 | [Telegram Premium 会员](https://mbotj.com/#service-membership) | 想给自己或好友开通会员权益，可选 3、6、12 个月。填写接收人的 @用户名，核对头像和账号，开通后在对方资料页确认会员状态。 |
 | [Telegram Stars 星币](https://mbotj.com/#service-stars) | 需要在 Telegram 内使用星星支付数字内容时，按颗数选择，如 50、100、250 或 500 颗。核对接收账号和总价，到账后查看 Stars 余额。 |
+| [频道助力](https://mbotj.com/help/channel-boost/) | 给公开频道或群组增加助力。填写 @用户名和次数，付款前核对阶梯价。部分完成并核实后，未完成部分按原价自动退回。 |
 | [纯流量 eSIM](https://mbotj.com/#service-esim) | 旅行上网、地图和聊天。短途可比较 3 天 3 GB 和 30 天 15 GB。跨地区行程要逐一核对覆盖范围，例如香港和澳门是否都包含。 |
 | [带号 eSIM](https://mbotj.com/#service-esim) | 需要手机号时，先查号码地区及通话、短信能力。带号不保证能收到所有平台的验证码。 |
 | [可续费 eSIM](https://mbotj.com/#service-esim) | 适合长期停留。比较 90、180、365 天等有效期，确认能否在原卡上续费。已购卡片可在原店查询号码和剩余流量。 |
 | [TRON 能量闪租](https://mbotj.com/#service-energy) | 只在短时间内使用，可查看 15 分钟或 1 小时方案。确认使用地址、能量数量和开始时间。 |
+| [多链燃料](https://mbotj.com/help/multichain-gas/) | 为指定网络补充支付手续费的原生币。先核对收币网络和币种，再选择数量，付款前查看含费总价。 |
 | [限时与按笔能量](https://mbotj.com/#service-energy) | 连续使用可比较 24 小时、72 小时或 30 天方案。按笔套餐还要看可用笔数、单笔额度和未用完的失效规则。 |
 | [TRX 兑换](https://mbotj.com/#service-exchange) | 用于 TRON 主网。按订单核对兑换方向、接收网络和预计到账的 TRX 数量。 |
 | [GRAM 兑换](https://mbotj.com/#service-exchange) | 用于 TON 主网。分别核对币种和接收地址，完成后按订单记录查看结果。 |
