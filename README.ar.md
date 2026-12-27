@@ -16,6 +16,17 @@
 
 <div dir="rtl">
 
+## أدوات مجانية
+
+تقديرات محلية من مدخلاتك. استخدم عملة واحدة. لا نتحقق من الأسعار أو التوفر لحظيًا. تأكد في المتجر.
+
+- [طاقة TRON ورسوم تحويل USDT](https://mbotj.com/ar/products/tron-energy/calculator/)
+- [ميزانية الغاز عبر الشبكات](https://mbotj.com/ar/products/multichain-gas/calculator/)
+- [مقارنة التكلفة الشهرية لاشتراك Telegram Premium](https://mbotj.com/ar/products/telegram-premium/calculator/)
+- [ميزانية نجوم Telegram Stars](https://mbotj.com/ar/products/telegram-stars/calculator/)
+- [التعزيزات المتبقية للقناة](https://mbotj.com/ar/products/channel-boost/calculator/)
+- [مقارنة باقات السفر eSIM حسب البلد](https://mbotj.com/ar/products/esim/calculator/)
+
 ## اختر حسب هدفك
 
 - [إهداء بريميوم أو النجوم](https://mbotj.com/ar/help/telegram-premium-stars/)
@@ -29,27 +40,27 @@
 
 | المنتج | الاستخدام وطريقة الاختيار |
 | ---: | ---: |
-| [اشتراك Telegram Premium](https://mbotj.com/ar/products/telegram-premium/) | اشترك لنفسك أو أهدِ صديقًا اشتراكًا لمدة 3 أو 6 أو 12 شهرًا. تحقق من اسم المستخدم وملفه قبل الدفع ثم راجع حالة الاشتراك في حساب المستلم. |
-| [نجوم Telegram Stars](https://mbotj.com/ar/products/telegram-stars/) | تُستخدم لدفع ثمن المحتوى الرقمي على تيليجرام. قارن مثلًا بين 50 و100 و250 و500 نجمة. تأكد من المستلم والسعر الإجمالي ثم راجع رصيد النجوم. |
-| [تعزيز القناة](https://mbotj.com/ar/products/channel-boost/) | أدخل اسم المستخدم العام للقناة أو المجموعة وعدد التعزيزات. راجع سعر الشريحة. عند تأكيد التنفيذ الجزئي يعود ثمن التعزيزات المتبقية تلقائيًا. |
-| [شريحة eSIM للبيانات](https://mbotj.com/ar/products/esim/) | من أمثلة اليابان 3 غيغابايت لثلاثة أيام أو 30 غيغابايت لمدة 15 يوماً. وفي تايلاند 1 أو 20 غيغابايت لأسبوع. راجع المتاح في البوت. |
-| [شريحة eSIM برقم](https://mbotj.com/ar/products/esim/) | راجع منطقة الرقم ودعم المكالمات والرسائل النصية. قد لا تصل رسائل التحقق من بعض الخدمات. |
-| [شريحة eSIM قابلة للشحن](https://mbotj.com/ar/products/esim/) | للإقامة الطويلة قارن باقات 90 و180 و365 يومًا. تأكد من إمكانية شحن الخط نفسه وراجع الرقم والبيانات المتبقية في المتجر الأصلي. |
-| [تأجير طاقة TRON السريع](https://mbotj.com/ar/products/tron-energy/) | للاستخدام القصير قارن مدة 15 دقيقة بساعة واحدة. راجع عنوان الاستلام وكمية الطاقة ووقت البدء. |
-| [وقود الشبكات](https://mbotj.com/ar/products/multichain-gas/) | اشحن العملة الأصلية لدفع رسوم الشبكة. طابق الشبكة والعملة مع محفظتك ثم اختر الكمية وراجع السعر الشامل للرسوم. |
-| [طاقة بالمدة أو بالمعاملة](https://mbotj.com/ar/products/tron-energy/) | للاستخدام المتكرر قارن 24 ساعة و72 ساعة و30 يومًا. للباقات بالمعاملة راجع العدد وحصة كل معاملة وصلاحية الرصيد المتبقي. |
-| [تبديل TRX](https://mbotj.com/ar/products/token-exchange/) | على شبكة TRON. تحقق من اتجاه التبديل وشبكة الاستلام والكمية المتوقعة من TRX. |
-| [تبديل GRAM](https://mbotj.com/ar/products/token-exchange/) | على شبكة TON. تحقق من الأصل وعنوان الاستلام ثم راجع النتيجة في الطلب الأصلي. |
-| [تنبيهات العناوين](https://mbotj.com/ar/products/address-monitoring/) | لتتبع التحويلات الواردة أو الصادرة اختر باقة وأضف عنوانًا عامًا وحدد الأصل ونطاق المبالغ. تشمل التنبيهات الحركات الجديدة المطابقة فقط. |
-| [حسابات Telegram1](https://mbotj.com/ar/products/telegram-account/) | قارن البلد ورمز الاتصال وعمر الحساب والاشتراك وملفات التسليم ومهلة الفحص. |
-| [حسابات Telegram2](https://mbotj.com/ar/products/telegram-account/) | قائمة ثانية لحسابات تيليجرام. قارن صيغ التسليم والشروط للمنطقة نفسها. الرقم يحدد القائمة ولا يدل على مستوى الحساب. |
-| [استقبال رسائل SMS](https://mbotj.com/ar/products/sms/) | اختر البلد والخدمة والصلاحية واعرض الرسائل في «أرقامي». راجع قيود العمر والمنطقة والاستخدام. |
-| [بروكسي IP](https://mbotj.com/ar/products/proxy-ip/) | قارن IPv4 المخصص والمشترك وIPv6 وبروكسي تيليجرام من حيث التطبيق والبروتوكول والمنطقة وطريقة الوصول والمدة. |
-| [الترويج على منصات التواصل](https://mbotj.com/ar/products/traffic-service/) | حدد ما إذا كانت الخدمة تخص قناة أو ملفًا أو منشورًا وراجع المقياس والكمية والمدة. استخدم روابط عامة مأذونًا بها فقط. |
+| [اشتراك Telegram Premium](https://mbotj.com/ar/products/telegram-premium/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_telegram-premium_ar) | اشترك لنفسك أو أهدِ صديقًا اشتراكًا لمدة 3 أو 6 أو 12 شهرًا. تحقق من اسم المستخدم وملفه قبل الدفع ثم راجع حالة الاشتراك في حساب المستلم. |
+| [نجوم Telegram Stars](https://mbotj.com/ar/products/telegram-stars/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_telegram-stars_ar) | تُستخدم لدفع ثمن المحتوى الرقمي على تيليجرام. قارن مثلًا بين 50 و100 و250 و500 نجمة. تأكد من المستلم والسعر الإجمالي ثم راجع رصيد النجوم. |
+| [تعزيز القناة](https://mbotj.com/ar/products/channel-boost/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_channel-boost_ar) | أدخل اسم المستخدم العام للقناة أو المجموعة وعدد التعزيزات. راجع سعر الشريحة. عند تأكيد التنفيذ الجزئي يعود ثمن التعزيزات المتبقية تلقائيًا. |
+| [شريحة eSIM للبيانات](https://mbotj.com/ar/products/esim/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_esim_ar) | من أمثلة اليابان 3 غيغابايت لثلاثة أيام أو 30 غيغابايت لمدة 15 يوماً. وفي تايلاند 1 أو 20 غيغابايت لأسبوع. راجع المتاح في البوت. |
+| [شريحة eSIM برقم](https://mbotj.com/ar/products/esim/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_esim_ar) | راجع منطقة الرقم ودعم المكالمات والرسائل النصية. قد لا تصل رسائل التحقق من بعض الخدمات. |
+| [شريحة eSIM قابلة للشحن](https://mbotj.com/ar/products/esim/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_esim_ar) | للإقامة الطويلة قارن باقات 90 و180 و365 يومًا. تأكد من إمكانية شحن الخط نفسه وراجع الرقم والبيانات المتبقية في المتجر الأصلي. |
+| [تأجير طاقة TRON السريع](https://mbotj.com/ar/products/tron-energy/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_tron-energy_ar) | للاستخدام القصير قارن مدة 15 دقيقة بساعة واحدة. راجع عنوان الاستلام وكمية الطاقة ووقت البدء. |
+| [وقود الشبكات](https://mbotj.com/ar/products/multichain-gas/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_multichain-gas_ar) | اشحن العملة الأصلية لدفع رسوم الشبكة. طابق الشبكة والعملة مع محفظتك ثم اختر الكمية وراجع السعر الشامل للرسوم. |
+| [طاقة بالمدة أو بالمعاملة](https://mbotj.com/ar/products/tron-energy/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_tron-energy_ar) | للاستخدام المتكرر قارن 24 ساعة و72 ساعة و30 يومًا. للباقات بالمعاملة راجع العدد وحصة كل معاملة وصلاحية الرصيد المتبقي. |
+| [تبديل TRX](https://mbotj.com/ar/products/token-exchange/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_token-exchange_ar) | على شبكة TRON. تحقق من اتجاه التبديل وشبكة الاستلام والكمية المتوقعة من TRX. |
+| [تبديل GRAM](https://mbotj.com/ar/products/token-exchange/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_token-exchange_ar) | على شبكة TON. تحقق من الأصل وعنوان الاستلام ثم راجع النتيجة في الطلب الأصلي. |
+| [تنبيهات العناوين](https://mbotj.com/ar/products/address-monitoring/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_address-monitoring_ar) | لتتبع التحويلات الواردة أو الصادرة اختر باقة وأضف عنوانًا عامًا وحدد الأصل ونطاق المبالغ. تشمل التنبيهات الحركات الجديدة المطابقة فقط. |
+| [حسابات Telegram1](https://mbotj.com/ar/products/telegram-account/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_telegram-account_ar) | قارن البلد ورمز الاتصال وعمر الحساب والاشتراك وملفات التسليم ومهلة الفحص. |
+| [حسابات Telegram2](https://mbotj.com/ar/products/telegram-account/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_telegram-account_ar) | قائمة ثانية لحسابات تيليجرام. قارن صيغ التسليم والشروط للمنطقة نفسها. الرقم يحدد القائمة ولا يدل على مستوى الحساب. |
+| [استقبال رسائل SMS](https://mbotj.com/ar/products/sms/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_sms_ar) | اختر البلد والخدمة والصلاحية واعرض الرسائل في «أرقامي». راجع قيود العمر والمنطقة والاستخدام. |
+| [بروكسي IP](https://mbotj.com/ar/products/proxy-ip/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_proxy-ip_ar) | قارن IPv4 المخصص والمشترك وIPv6 وبروكسي تيليجرام من حيث التطبيق والبروتوكول والمنطقة وطريقة الوصول والمدة. |
+| [الترويج على منصات التواصل](https://mbotj.com/ar/products/traffic-service/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_traffic-service_ar) | حدد ما إذا كانت الخدمة تخص قناة أو ملفًا أو منشورًا وراجع المقياس والكمية والمدة. استخدم روابط عامة مأذونًا بها فقط. |
 | [المنتجات الرقمية](https://mbotj.com/ar/#service-store) | تشمل رموز الاسترداد والنصوص والملفات. افتح رسالة التسليم في المتجر الأصلي وراجع الكمية والتعليمات. |
 | [السلع المادية](https://mbotj.com/ar/#service-store) | راجع مناطق الشحن والمدة المتوقعة وشروط ما بعد البيع في وصف السلعة. |
 
-### [حسابات المنصات وخدمات الترويج](https://mbotj.com/ar/products/accounts/)
+### [حسابات المنصات وخدمات الترويج](https://mbotj.com/ar/products/accounts/) · [افتح المتجر](https://t.me/mbotjbot?start=go_gh_accounts_ar)
 
 الحسابات اختر المنصة لمراجعة محتويات التسليم ومهلة الفحص وشروط الشراء.
 
