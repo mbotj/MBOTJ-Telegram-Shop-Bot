@@ -14,6 +14,17 @@
   <a href="https://mbotj.com/en/products/">Catalog</a> · <a href="https://mbotj.com/en/#user-help">Buying guide</a> · <a href="https://mbotj.com/en/#agent-help">Open a shop</a> · <a href="https://mbotj.com/en/#knowledge-help">Help center</a> · <a href="https://mbotj.com/en/#rules">Terms</a> · <a href="https://mbotj.com/en/#supplier">Partnerships</a>
 </p>
 
+## Free tools
+
+Local estimates from your inputs. Use one currency. No live quotes or availability checks. Verify in the shop.
+
+- [TRON Energy and USDT transfer fees](https://mbotj.com/en/products/tron-energy/calculator/)
+- [Multichain gas budget](https://mbotj.com/en/products/multichain-gas/calculator/)
+- [Telegram Premium monthly cost comparison](https://mbotj.com/en/products/telegram-premium/calculator/)
+- [Telegram Stars budget](https://mbotj.com/en/products/telegram-stars/calculator/)
+- [Channel boost gap](https://mbotj.com/en/products/channel-boost/calculator/)
+- [Travel eSIM country plan comparison](https://mbotj.com/en/products/esim/calculator/)
+
 ## Start with your goal
 
 - [Gift Premium or Stars](https://mbotj.com/en/help/telegram-premium-stars/)
@@ -27,27 +38,27 @@ Select a product for details. The options below are examples. Check coverage, st
 
 | Product | What it does and how to choose |
 | --- | --- |
-| [Telegram Premium](https://mbotj.com/en/products/telegram-premium/) | Give yourself or a friend a 3, 6 or 12-month subscription. Verify the recipient’s @username and profile before paying, then check Premium status on that account. |
-| [Telegram Stars](https://mbotj.com/en/products/telegram-stars/) | Pay for digital content within Telegram. Compare quantities such as 50, 100, 250 or 500 Stars. Check the recipient, total price and resulting Stars balance. |
-| [Channel Boosts](https://mbotj.com/en/products/channel-boost/) | Boost a public Telegram channel or group. Enter its @username and the number of boosts, then check the tier price. Verified partial deliveries receive an automatic refund for the shortfall. |
-| [Data-only eSIM](https://mbotj.com/en/products/esim/) | Examples include 3 GB for 3 days or 30 GB for 15 days in Japan, and 1 GB or 20 GB for 7 days in Thailand. Check current plans in the bot. |
-| [eSIM with a number](https://mbotj.com/en/products/esim/) | If you need a phone number, check its region and support for calls and SMS. Some services may not send verification messages to it. |
-| [Reloadable eSIM](https://mbotj.com/en/products/esim/) | For longer stays, compare 90, 180 or 365-day options. Check whether you can top up the same line. Look up your number and remaining data in the original shop. |
-| [TRON Energy flash rental](https://mbotj.com/en/products/tron-energy/) | For a short window, compare 15-minute and 1-hour rentals. Check the address, units of Energy and start time. |
-| [Gas Tokens](https://mbotj.com/en/products/multichain-gas/) | Top up a network’s native token for transaction fees. Match the network and asset to your wallet, choose the amount and review the total including fees. |
-| [Timed or per-use Energy](https://mbotj.com/en/products/tron-energy/) | For regular use, compare 24 hours, 72 hours or 30 days. For per-transaction plans, check the count, allowance per use and expiry of unused units. |
-| [TRX exchange](https://mbotj.com/en/products/token-exchange/) | For the TRON network. Check the swap direction, destination network and expected TRX amount. |
-| [GRAM exchange](https://mbotj.com/en/products/token-exchange/) | For the TON network. Verify the asset and destination, then check the result in the original order. |
-| [Wallet address alerts](https://mbotj.com/en/products/address-monitoring/) | Follow incoming or outgoing transfers. Choose a plan, add a public address and filter by asset and amount. Only new matching activity triggers alerts. |
-| [Telegram1 accounts](https://mbotj.com/en/products/telegram-account/) | Compare country, calling code, account age, membership, delivery files and the inspection window. |
-| [Telegram2 accounts](https://mbotj.com/en/products/telegram-account/) | A separate Telegram account catalog. Compare the delivery format and terms for the same region. The number identifies the catalog, not an account grade. |
-| [SMS reception](https://mbotj.com/en/products/sms/) | Select a country, service and validity period. Look for the number and messages in My Numbers. Check age, regional and usage restrictions. |
-| [Proxy IP](https://mbotj.com/en/products/proxy-ip/) | Compare dedicated IPv4, shared IPv4, IPv6 and Telegram proxies by client support, protocol, region, access method and term. |
-| [Social media promotion](https://mbotj.com/en/products/traffic-service/) | Select the platform and check whether the target is a channel, profile or post. Confirm the metric, quantity and delivery window. Use only authorized public links. |
+| [Telegram Premium](https://mbotj.com/en/products/telegram-premium/) · [Open shop](https://t.me/mbotjbot?start=go_gh_telegram-premium_en) | Give yourself or a friend a 3, 6 or 12-month subscription. Verify the recipient’s @username and profile before paying, then check Premium status on that account. |
+| [Telegram Stars](https://mbotj.com/en/products/telegram-stars/) · [Open shop](https://t.me/mbotjbot?start=go_gh_telegram-stars_en) | Pay for digital content within Telegram. Compare quantities such as 50, 100, 250 or 500 Stars. Check the recipient, total price and resulting Stars balance. |
+| [Channel Boosts](https://mbotj.com/en/products/channel-boost/) · [Open shop](https://t.me/mbotjbot?start=go_gh_channel-boost_en) | Boost a public Telegram channel or group. Enter its @username and the number of boosts, then check the tier price. Verified partial deliveries receive an automatic refund for the shortfall. |
+| [Data-only eSIM](https://mbotj.com/en/products/esim/) · [Open shop](https://t.me/mbotjbot?start=go_gh_esim_en) | Examples include 3 GB for 3 days or 30 GB for 15 days in Japan, and 1 GB or 20 GB for 7 days in Thailand. Check current plans in the bot. |
+| [eSIM with a number](https://mbotj.com/en/products/esim/) · [Open shop](https://t.me/mbotjbot?start=go_gh_esim_en) | If you need a phone number, check its region and support for calls and SMS. Some services may not send verification messages to it. |
+| [Reloadable eSIM](https://mbotj.com/en/products/esim/) · [Open shop](https://t.me/mbotjbot?start=go_gh_esim_en) | For longer stays, compare 90, 180 or 365-day options. Check whether you can top up the same line. Look up your number and remaining data in the original shop. |
+| [TRON Energy flash rental](https://mbotj.com/en/products/tron-energy/) · [Open shop](https://t.me/mbotjbot?start=go_gh_tron-energy_en) | For a short window, compare 15-minute and 1-hour rentals. Check the address, units of Energy and start time. |
+| [Gas Tokens](https://mbotj.com/en/products/multichain-gas/) · [Open shop](https://t.me/mbotjbot?start=go_gh_multichain-gas_en) | Top up a network’s native token for transaction fees. Match the network and asset to your wallet, choose the amount and review the total including fees. |
+| [Timed or per-use Energy](https://mbotj.com/en/products/tron-energy/) · [Open shop](https://t.me/mbotjbot?start=go_gh_tron-energy_en) | For regular use, compare 24 hours, 72 hours or 30 days. For per-transaction plans, check the count, allowance per use and expiry of unused units. |
+| [TRX exchange](https://mbotj.com/en/products/token-exchange/) · [Open shop](https://t.me/mbotjbot?start=go_gh_token-exchange_en) | For the TRON network. Check the swap direction, destination network and expected TRX amount. |
+| [GRAM exchange](https://mbotj.com/en/products/token-exchange/) · [Open shop](https://t.me/mbotjbot?start=go_gh_token-exchange_en) | For the TON network. Verify the asset and destination, then check the result in the original order. |
+| [Wallet address alerts](https://mbotj.com/en/products/address-monitoring/) · [Open shop](https://t.me/mbotjbot?start=go_gh_address-monitoring_en) | Follow incoming or outgoing transfers. Choose a plan, add a public address and filter by asset and amount. Only new matching activity triggers alerts. |
+| [Telegram1 accounts](https://mbotj.com/en/products/telegram-account/) · [Open shop](https://t.me/mbotjbot?start=go_gh_telegram-account_en) | Compare country, calling code, account age, membership, delivery files and the inspection window. |
+| [Telegram2 accounts](https://mbotj.com/en/products/telegram-account/) · [Open shop](https://t.me/mbotjbot?start=go_gh_telegram-account_en) | A separate Telegram account catalog. Compare the delivery format and terms for the same region. The number identifies the catalog, not an account grade. |
+| [SMS reception](https://mbotj.com/en/products/sms/) · [Open shop](https://t.me/mbotjbot?start=go_gh_sms_en) | Select a country, service and validity period. Look for the number and messages in My Numbers. Check age, regional and usage restrictions. |
+| [Proxy IP](https://mbotj.com/en/products/proxy-ip/) · [Open shop](https://t.me/mbotjbot?start=go_gh_proxy-ip_en) | Compare dedicated IPv4, shared IPv4, IPv6 and Telegram proxies by client support, protocol, region, access method and term. |
+| [Social media promotion](https://mbotj.com/en/products/traffic-service/) · [Open shop](https://t.me/mbotjbot?start=go_gh_traffic-service_en) | Select the platform and check whether the target is a channel, profile or post. Confirm the metric, quantity and delivery window. Use only authorized public links. |
 | [Digital store items](https://mbotj.com/en/#service-store) | Codes, text and files are delivered with the order. Open the delivery message in the original shop and check the quantity and instructions. |
 | [Physical store items](https://mbotj.com/en/#service-store) | Check shipping coverage, estimated delivery and support terms on the seller’s listing. |
 
-### [Platform accounts and promotion](https://mbotj.com/en/products/accounts/)
+### [Platform accounts and promotion](https://mbotj.com/en/products/accounts/) · [Open shop](https://t.me/mbotjbot?start=go_gh_accounts_en)
 
 Select a platform to check what is delivered, the inspection window and transaction terms.
 
