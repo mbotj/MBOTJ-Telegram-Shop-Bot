@@ -2,7 +2,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.ar.md">العربية</a> · <strong>हिन्दी</strong></p>
 
-<p align="center">Telegram Premium, Stars, चैनल बूस्ट, यात्रा के लिए eSIM और गैस टोकन खरीदें या अपना स्टोर खोलें।</p>
+<p align="center">Telegram Premium, Stars, चैनल बूस्ट, यात्रा eSIM, TRON एनर्जी, गैस टोकन और पते के अलर्ट की तुलना करें।</p>
 
 <p align="center">
   <strong>🌐 <a href="https://mbotj.com/hi/">mbotj.com</a></strong>
@@ -11,8 +11,15 @@
 </p>
 
 <p align="center">
-  <a href="https://mbotj.com/hi/#catalog">उत्पाद सूची</a> · <a href="https://mbotj.com/hi/#knowledge-help">गाइड</a> · <a href="https://mbotj.com/hi/#rules">नियम</a> · <a href="https://mbotj.com/hi/#supplier">साझेदारी</a>
+  <a href="https://mbotj.com/hi/products/">उत्पाद सूची</a> · <a href="https://mbotj.com/hi/#knowledge-help">गाइड</a> · <a href="https://mbotj.com/hi/#rules">नियम</a> · <a href="https://mbotj.com/hi/#supplier">साझेदारी</a>
 </p>
+
+## अपनी ज़रूरत चुनें
+
+- [Premium या Stars उपहार दें](https://mbotj.com/hi/help/telegram-premium-stars/)
+- [चैनल बूस्ट करें](https://mbotj.com/hi/products/channel-boost/)
+- [यात्रा eSIM चुनें](https://mbotj.com/hi/help/choose-travel-esim/)
+- [TRON एनर्जी किराया](https://mbotj.com/hi/products/tron-energy/) · [गैस टोकन](https://mbotj.com/hi/products/multichain-gas/)
 
 ## उत्पाद, प्लान और खरीदारी की गाइड
 
@@ -20,29 +27,29 @@
 
 | उत्पाद | उपयोग और चुनाव |
 | --- | --- |
-| [Telegram Premium](https://mbotj.com/hi/#service-membership) | अपने लिए या उपहार में 3, 6 या 12 महीने की सदस्यता लें। भुगतान से पहले पाने वाले का यूज़रनेम और प्रोफ़ाइल जाँचें। फिर उसी खाते में सदस्यता की स्थिति देखें। |
-| [Telegram Stars](https://mbotj.com/hi/#service-stars) | Telegram में डिजिटल सामग्री के भुगतान के लिए स्टार्स लें। जैसे 50, 100, 250 या 500 स्टार्स। पाने वाला खाता, कुल कीमत और बाद में स्टार्स का बैलेंस जाँचें। |
-| [चैनल बूस्ट](https://mbotj.com/hi/help/channel-boost/) | सार्वजनिक चैनल या समूह का @यूज़रनेम और बूस्ट की संख्या भरें। भुगतान से पहले दर जाँचें। आंशिक डिलीवरी की पुष्टि पर बचे हुए बूस्ट का पैसा अपने आप लौटता है। |
-| [सिर्फ़ डेटा वाली eSIM](https://mbotj.com/hi/#service-esim) | मैप, चैट और इंटरनेट के लिए 3 दिन के 3 GB और 30 दिन के 15 GB जैसे प्लान देखें। हांगकांग और मकाओ की यात्रा में दोनों जगहों की कवरेज जाँचें। |
-| [नंबर वाली eSIM](https://mbotj.com/hi/#service-esim) | नंबर का क्षेत्र और कॉल व SMS की सुविधा देखें। हर सेवा का वेरिफ़िकेशन संदेश मिलने की गारंटी नहीं है। |
-| [रिचार्ज वाली eSIM](https://mbotj.com/hi/#service-esim) | लंबी यात्रा के लिए 90, 180 और 365 दिन के विकल्प देखें। पता करें कि उसी लाइन पर रिचार्ज हो सकता है या नहीं। मूल स्टोर में नंबर और बचा हुआ डेटा देखें। |
-| [TRON एनर्जी का छोटा प्लान](https://mbotj.com/hi/#service-energy) | थोड़ी देर के लिए 15 मिनट या 1 घंटे का किराया देखें। पता, एनर्जी की मात्रा और शुरू होने का समय जाँचें। |
-| [गैस टोकन](https://mbotj.com/hi/help/multichain-gas/) | नेटवर्क की फीस देने के लिए उसका मूल टोकन लें। अपने वॉलेट में नेटवर्क और मुद्रा मिलाएँ, फिर मात्रा चुनकर शुल्क सहित कुल कीमत जाँचें। |
-| [समय या लेनदेन के अनुसार एनर्जी](https://mbotj.com/hi/#service-energy) | बार-बार इस्तेमाल के लिए 24 घंटे, 72 घंटे या 30 दिन की तुलना करें। लेनदेन वाले प्लान में संख्या, हर बार की सीमा और बची हुई इकाइयों की वैधता देखें। |
-| [TRX एक्सचेंज](https://mbotj.com/hi/#service-exchange) | TRON नेटवर्क के लिए। एक्सचेंज की दिशा, प्राप्ति का नेटवर्क और मिलने वाली TRX राशि जाँचें। |
-| [GRAM एक्सचेंज](https://mbotj.com/hi/#service-exchange) | TON नेटवर्क के लिए। टोकन और पाने वाले का पता जाँचें और नतीजा मूल ऑर्डर में देखें। |
-| [वॉलेट पते के अलर्ट](https://mbotj.com/hi/#service-monitor) | आने या जाने वाले ट्रांसफ़र के लिए प्लान चुनें। सार्वजनिक पता जोड़ें और एसेट व राशि की सीमा तय करें। सिर्फ़ मेल खाने वाली नई गतिविधि की सूचना मिलेगी। |
-| [Telegram1 खाते](https://mbotj.com/hi/#service-telegram) | देश, फ़ोन कोड, खाते की उम्र, सदस्यता, मिलने वाली फ़ाइलें और जाँच की समय सीमा देखें। |
-| [Telegram2 खाते](https://mbotj.com/hi/#service-telegram) | Telegram खातों की दूसरी सूची। एक ही क्षेत्र के फ़ॉर्मैट और शर्तों की तुलना करें। अंक सूची का है, खाते की रेटिंग का नहीं। |
-| [SMS सेवा](https://mbotj.com/hi/#service-sms) | देश, सेवा और अवधि चुनें। «मेरे नंबर» में संदेश देखें। उम्र, क्षेत्र और उपयोग की पाबंदियाँ जाँचें। |
-| [प्रॉक्सी IP](https://mbotj.com/hi/#catalog-proxy-ip) | केवल पूर्वावलोकन। निजी या साझा IPv4, IPv6 और Telegram प्रॉक्सी के ऐप, प्रोटोकॉल, क्षेत्र, पहुँच और अवधि की तुलना करें। |
-| [सोशल मीडिया प्रचार](https://mbotj.com/hi/#service-traffic) | देखें कि सेवा चैनल, प्रोफ़ाइल या पोस्ट के लिए है। मापदंड, मात्रा और समय जाँचें। केवल अधिकृत सार्वजनिक लिंक दें। |
+| [Telegram Premium](https://mbotj.com/hi/products/telegram-premium/) | अपने लिए या उपहार में 3, 6 या 12 महीने की सदस्यता लें। भुगतान से पहले पाने वाले का यूज़रनेम और प्रोफ़ाइल जाँचें। फिर उसी खाते में सदस्यता की स्थिति देखें। |
+| [Telegram Stars](https://mbotj.com/hi/products/telegram-stars/) | Telegram में डिजिटल सामग्री के भुगतान के लिए स्टार्स लें। जैसे 50, 100, 250 या 500 स्टार्स। पाने वाला खाता, कुल कीमत और बाद में स्टार्स का बैलेंस जाँचें। |
+| [चैनल बूस्ट](https://mbotj.com/hi/products/channel-boost/) | सार्वजनिक चैनल या समूह का @यूज़रनेम और बूस्ट की संख्या भरें। भुगतान से पहले दर जाँचें। आंशिक डिलीवरी की पुष्टि पर बचे हुए बूस्ट का पैसा अपने आप लौटता है। |
+| [सिर्फ़ डेटा वाली eSIM](https://mbotj.com/hi/products/esim/) | जापान में 3 दिन के लिए 3 GB या 15 दिन के लिए 30 GB और थाईलैंड में 7 दिन के लिए 1 या 20 GB उदाहरण हैं। उपलब्धता बॉट में जाँचें। |
+| [नंबर वाली eSIM](https://mbotj.com/hi/products/esim/) | नंबर का क्षेत्र और कॉल व SMS की सुविधा देखें। हर सेवा का वेरिफ़िकेशन संदेश मिलने की गारंटी नहीं है। |
+| [रिचार्ज वाली eSIM](https://mbotj.com/hi/products/esim/) | लंबी यात्रा के लिए 90, 180 और 365 दिन के विकल्प देखें। पता करें कि उसी लाइन पर रिचार्ज हो सकता है या नहीं। मूल स्टोर में नंबर और बचा हुआ डेटा देखें। |
+| [TRON एनर्जी का छोटा प्लान](https://mbotj.com/hi/products/tron-energy/) | थोड़ी देर के लिए 15 मिनट या 1 घंटे का किराया देखें। पता, एनर्जी की मात्रा और शुरू होने का समय जाँचें। |
+| [गैस टोकन](https://mbotj.com/hi/products/multichain-gas/) | नेटवर्क की फीस देने के लिए उसका मूल टोकन लें। अपने वॉलेट में नेटवर्क और मुद्रा मिलाएँ, फिर मात्रा चुनकर शुल्क सहित कुल कीमत जाँचें। |
+| [समय या लेनदेन के अनुसार एनर्जी](https://mbotj.com/hi/products/tron-energy/) | बार-बार इस्तेमाल के लिए 24 घंटे, 72 घंटे या 30 दिन की तुलना करें। लेनदेन वाले प्लान में संख्या, हर बार की सीमा और बची हुई इकाइयों की वैधता देखें। |
+| [TRX एक्सचेंज](https://mbotj.com/hi/products/token-exchange/) | TRON नेटवर्क के लिए। एक्सचेंज की दिशा, प्राप्ति का नेटवर्क और मिलने वाली TRX राशि जाँचें। |
+| [GRAM एक्सचेंज](https://mbotj.com/hi/products/token-exchange/) | TON नेटवर्क के लिए। टोकन और पाने वाले का पता जाँचें और नतीजा मूल ऑर्डर में देखें। |
+| [वॉलेट पते के अलर्ट](https://mbotj.com/hi/products/address-monitoring/) | आने या जाने वाले ट्रांसफ़र के लिए प्लान चुनें। सार्वजनिक पता जोड़ें और एसेट व राशि की सीमा तय करें। सिर्फ़ मेल खाने वाली नई गतिविधि की सूचना मिलेगी। |
+| [Telegram1 खाते](https://mbotj.com/hi/products/telegram-account/) | देश, फ़ोन कोड, खाते की उम्र, सदस्यता, मिलने वाली फ़ाइलें और जाँच की समय सीमा देखें। |
+| [Telegram2 खाते](https://mbotj.com/hi/products/telegram-account/) | Telegram खातों की दूसरी सूची। एक ही क्षेत्र के फ़ॉर्मैट और शर्तों की तुलना करें। अंक सूची का है, खाते की रेटिंग का नहीं। |
+| [SMS सेवा](https://mbotj.com/hi/products/sms/) | देश, सेवा और अवधि चुनें। «मेरे नंबर» में संदेश देखें। उम्र, क्षेत्र और उपयोग की पाबंदियाँ जाँचें। |
+| [प्रॉक्सी IP](https://mbotj.com/hi/products/proxy-ip/) | निजी या साझा IPv4, IPv6 और Telegram प्रॉक्सी के ऐप, प्रोटोकॉल, क्षेत्र, पहुँच और अवधि की तुलना करें। |
+| [सोशल मीडिया प्रचार](https://mbotj.com/hi/products/traffic-service/) | देखें कि सेवा चैनल, प्रोफ़ाइल या पोस्ट के लिए है। मापदंड, मात्रा और समय जाँचें। केवल अधिकृत सार्वजनिक लिंक दें। |
 | [डिजिटल उत्पाद](https://mbotj.com/hi/#service-store) | कोड, टेक्स्ट और फ़ाइलें ऑर्डर में मिलती हैं। मूल स्टोर का डिलीवरी संदेश खोलकर संख्या और निर्देश देखें। |
 | [भौतिक सामान](https://mbotj.com/hi/#service-store) | उत्पाद के विवरण में शिपिंग क्षेत्र, अनुमानित समय और बिक्री के बाद की शर्तें देखें। |
 
-### [प्लेटफ़ॉर्म खाते और प्रचार](https://mbotj.com/hi/#catalog-platform-accounts)
+### [प्लेटफ़ॉर्म खाते और प्रचार](https://mbotj.com/hi/products/accounts/)
 
-खाते केवल पूर्वावलोकन के लिए हैं। क्या मिलेगा, जाँच का समय और खरीद की शर्तें देखने के लिए प्लेटफ़ॉर्म चुनें।
+क्या मिलेगा, जाँच का समय और खरीद की शर्तें देखने के लिए प्लेटफ़ॉर्म चुनें।
 
 [Facebook](https://mbotj.com/hi/#rule-facebook-account) · [TikTok](https://mbotj.com/hi/#rule-tiktok-account) · [Instagram](https://mbotj.com/hi/#rule-instagram-account) · [Threads](https://mbotj.com/hi/#rule-threads-account) · [X / Twitter](https://mbotj.com/hi/#rule-x-account) · [Discord](https://mbotj.com/hi/#rule-discord-account) · [LinkedIn](https://mbotj.com/hi/#rule-linkedin-account) · [ईमेल खाते](https://mbotj.com/hi/#rule-email-account) · [Apple ID](https://mbotj.com/hi/#rule-apple-id)
 

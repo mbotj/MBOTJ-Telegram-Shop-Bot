@@ -2,7 +2,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <strong>Español</strong> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a></p>
 
-<p align="center">Compra Telegram Premium, Stars, impulsos de canal, eSIM de viaje y gas multired, o abre tu propia tienda.</p>
+<p align="center">Compara Telegram Premium, Stars, impulsos, eSIM de viaje, energía TRON, gas multired y alertas de direcciones.</p>
 
 <p align="center">
   <strong>🌐 <a href="https://mbotj.com/es/">mbotj.com</a></strong>
@@ -11,8 +11,15 @@
 </p>
 
 <p align="center">
-  <a href="https://mbotj.com/es/#catalog">Catálogo</a> · <a href="https://mbotj.com/es/#knowledge-help">Guías</a> · <a href="https://mbotj.com/es/#rules">Condiciones</a> · <a href="https://mbotj.com/es/#supplier">Colaboraciones</a>
+  <a href="https://mbotj.com/es/products/">Catálogo</a> · <a href="https://mbotj.com/es/#knowledge-help">Guías</a> · <a href="https://mbotj.com/es/#rules">Condiciones</a> · <a href="https://mbotj.com/es/#supplier">Colaboraciones</a>
 </p>
+
+## Elige según tu objetivo
+
+- [Regalar Premium o Stars](https://mbotj.com/es/help/telegram-premium-stars/)
+- [Impulsar un canal](https://mbotj.com/es/products/channel-boost/)
+- [Elegir una eSIM de viaje](https://mbotj.com/es/help/choose-travel-esim/)
+- [Alquiler de energía TRON](https://mbotj.com/es/products/tron-energy/) · [Gas multired](https://mbotj.com/es/products/multichain-gas/)
 
 ## Productos, planes y guía de compra
 
@@ -20,29 +27,29 @@ Elige un producto para ver los detalles. Los planes son ejemplos. Confirma cober
 
 | Producto | Para qué sirve y cómo elegir |
 | --- | --- |
-| [Telegram Premium](https://mbotj.com/es/#service-membership) | Activa una suscripción de 3, 6 o 12 meses para ti o para regalar. Verifica el @usuario y el perfil antes de pagar. Comprueba la suscripción en la cuenta de destino. |
-| [Telegram Stars](https://mbotj.com/es/#service-stars) | Sirven para pagar contenido digital en Telegram. Compara 50, 100, 250 o 500 estrellas. Confirma el destinatario y el total y revisa el saldo de Stars. |
-| [Impulsos de canal](https://mbotj.com/es/help/channel-boost/) | Indica el @usuario de un canal o grupo público y la cantidad de impulsos. Comprueba el precio por tramo. Si la entrega es parcial, se devuelve automáticamente la parte pendiente tras verificarla. |
-| [eSIM de datos](https://mbotj.com/es/#service-esim) | Para mapas, mensajes e internet móvil. Compara 3 GB para 3 días con 15 GB para 30 días. Si viajas por Hong Kong y Macao, comprueba que incluya ambos destinos. |
-| [eSIM con número](https://mbotj.com/es/#service-esim) | Si necesitas un número local, confirma la región y si admite llamadas y SMS. No todos los servicios envían códigos a todos los números. |
-| [eSIM recargable](https://mbotj.com/es/#service-esim) | Para estancias largas, compara planes de 90, 180 o 365 días y comprueba si puedes recargar la misma línea. Consulta el número y los datos restantes en la tienda original. |
-| [Alquiler rápido de energía TRON](https://mbotj.com/es/#service-energy) | Para un uso puntual, compara 15 minutos y 1 hora. Revisa la dirección, las unidades de energía y la hora de inicio. |
-| [Gas multired](https://mbotj.com/es/help/multichain-gas/) | Recarga la moneda nativa que cubre las comisiones de una red. Comprueba la red y el activo de la cartera antes de elegir la cantidad y revisar el total con comisiones. |
-| [Energía por tiempo o uso](https://mbotj.com/es/#service-energy) | Para uso frecuente, compara 24 horas, 72 horas y 30 días. En planes por operación comprueba la cantidad, el límite por uso y la caducidad. |
-| [Cambio de TRX](https://mbotj.com/es/#service-exchange) | En la red TRON. Comprueba el sentido del cambio, la red de destino y la cantidad prevista de TRX. |
-| [Cambio de GRAM](https://mbotj.com/es/#service-exchange) | En la red TON. Verifica el activo y la dirección de destino y consulta el resultado en el pedido original. |
-| [Alertas de direcciones](https://mbotj.com/es/#service-monitor) | Recibe avisos de entradas o salidas. Elige un plan, añade una dirección pública y filtra por activo e importe. Solo se avisa de movimientos nuevos que cumplan los filtros. |
-| [Cuentas Telegram1](https://mbotj.com/es/#service-telegram) | Compara país, prefijo, antigüedad, suscripción, archivos incluidos y plazo de revisión. |
-| [Cuentas Telegram2](https://mbotj.com/es/#service-telegram) | Es otro catálogo de cuentas de Telegram. Compara formatos y condiciones para una misma región. El número identifica el catálogo, no la calidad de la cuenta. |
-| [Recepción de SMS](https://mbotj.com/es/#service-sms) | Elige país, servicio y vigencia. Consulta los mensajes en «Mis números». Respeta las restricciones de edad, región y uso. |
-| [Proxy IP](https://mbotj.com/es/#catalog-proxy-ip) | Solo vista previa. Compara IPv4 dedicada o compartida, IPv6 y proxies de Telegram según el dispositivo, protocolo, región, acceso y duración. |
-| [Promoción en redes](https://mbotj.com/es/#service-traffic) | Comprueba si el servicio se aplica a un canal, perfil o publicación. Revisa métrica, cantidad y plazo. Usa solo enlaces públicos autorizados. |
+| [Telegram Premium](https://mbotj.com/es/products/telegram-premium/) | Activa una suscripción de 3, 6 o 12 meses para ti o para regalar. Verifica el @usuario y el perfil antes de pagar. Comprueba la suscripción en la cuenta de destino. |
+| [Telegram Stars](https://mbotj.com/es/products/telegram-stars/) | Sirven para pagar contenido digital en Telegram. Compara 50, 100, 250 o 500 estrellas. Confirma el destinatario y el total y revisa el saldo de Stars. |
+| [Impulsos de canal](https://mbotj.com/es/products/channel-boost/) | Indica el @usuario de un canal o grupo público y la cantidad de impulsos. Comprueba el precio por tramo. Si la entrega es parcial, se devuelve automáticamente la parte pendiente tras verificarla. |
+| [eSIM de datos](https://mbotj.com/es/products/esim/) | Ejemplos para Japón, 3 GB en 3 días o 30 GB en 15 días. En Tailandia, 1 o 20 GB en 7 días. Consulta la disponibilidad en el bot. |
+| [eSIM con número](https://mbotj.com/es/products/esim/) | Si necesitas un número local, confirma la región y si admite llamadas y SMS. No todos los servicios envían códigos a todos los números. |
+| [eSIM recargable](https://mbotj.com/es/products/esim/) | Para estancias largas, compara planes de 90, 180 o 365 días y comprueba si puedes recargar la misma línea. Consulta el número y los datos restantes en la tienda original. |
+| [Alquiler rápido de energía TRON](https://mbotj.com/es/products/tron-energy/) | Para un uso puntual, compara 15 minutos y 1 hora. Revisa la dirección, las unidades de energía y la hora de inicio. |
+| [Gas multired](https://mbotj.com/es/products/multichain-gas/) | Recarga la moneda nativa que cubre las comisiones de una red. Comprueba la red y el activo de la cartera antes de elegir la cantidad y revisar el total con comisiones. |
+| [Energía por tiempo o uso](https://mbotj.com/es/products/tron-energy/) | Para uso frecuente, compara 24 horas, 72 horas y 30 días. En planes por operación comprueba la cantidad, el límite por uso y la caducidad. |
+| [Cambio de TRX](https://mbotj.com/es/products/token-exchange/) | En la red TRON. Comprueba el sentido del cambio, la red de destino y la cantidad prevista de TRX. |
+| [Cambio de GRAM](https://mbotj.com/es/products/token-exchange/) | En la red TON. Verifica el activo y la dirección de destino y consulta el resultado en el pedido original. |
+| [Alertas de direcciones](https://mbotj.com/es/products/address-monitoring/) | Recibe avisos de entradas o salidas. Elige un plan, añade una dirección pública y filtra por activo e importe. Solo se avisa de movimientos nuevos que cumplan los filtros. |
+| [Cuentas Telegram1](https://mbotj.com/es/products/telegram-account/) | Compara país, prefijo, antigüedad, suscripción, archivos incluidos y plazo de revisión. |
+| [Cuentas Telegram2](https://mbotj.com/es/products/telegram-account/) | Es otro catálogo de cuentas de Telegram. Compara formatos y condiciones para una misma región. El número identifica el catálogo, no la calidad de la cuenta. |
+| [Recepción de SMS](https://mbotj.com/es/products/sms/) | Elige país, servicio y vigencia. Consulta los mensajes en «Mis números». Respeta las restricciones de edad, región y uso. |
+| [Proxy IP](https://mbotj.com/es/products/proxy-ip/) | Compara IPv4 dedicada o compartida, IPv6 y proxies de Telegram según el dispositivo, protocolo, región, acceso y duración. |
+| [Promoción en redes](https://mbotj.com/es/products/traffic-service/) | Comprueba si el servicio se aplica a un canal, perfil o publicación. Revisa métrica, cantidad y plazo. Usa solo enlaces públicos autorizados. |
 | [Productos digitales](https://mbotj.com/es/#service-store) | Recibe códigos, texto o archivos en el pedido. Abre el mensaje de entrega en la tienda original y verifica la cantidad y las instrucciones. |
 | [Productos físicos](https://mbotj.com/es/#service-store) | Revisa la zona de envío, el plazo estimado de entrega y las condiciones de posventa en la ficha. |
 
-### [Cuentas de plataformas y promoción](https://mbotj.com/es/#catalog-platform-accounts)
+### [Cuentas de plataformas y promoción](https://mbotj.com/es/products/accounts/)
 
-Las cuentas solo se muestran como vista previa. Elige una plataforma para consultar la entrega, los plazos de revisión y las condiciones de compra.
+Elige una plataforma para consultar la entrega, los plazos de revisión y las condiciones de compra.
 
 [Facebook](https://mbotj.com/es/#rule-facebook-account) · [TikTok](https://mbotj.com/es/#rule-tiktok-account) · [Instagram](https://mbotj.com/es/#rule-instagram-account) · [Threads](https://mbotj.com/es/#rule-threads-account) · [X / Twitter](https://mbotj.com/es/#rule-x-account) · [Discord](https://mbotj.com/es/#rule-discord-account) · [LinkedIn](https://mbotj.com/es/#rule-linkedin-account) · [Correo electrónico](https://mbotj.com/es/#rule-email-account) · [Apple ID](https://mbotj.com/es/#rule-apple-id)
 
