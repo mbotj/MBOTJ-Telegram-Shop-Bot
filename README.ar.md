@@ -2,7 +2,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a> · <strong>العربية</strong> · <a href="README.hi.md">हिन्दी</a></p>
 
-<p align="center" dir="rtl">اشترِ اشتراك تيليجرام بريميوم والنجوم وتعزيزات القنوات وشرائح السفر ووقود الشبكات أو افتح متجرك الخاص.</p>
+<p align="center" dir="rtl">قارن تيليجرام بريميوم والنجوم وتعزيز القنوات وشرائح السفر وطاقة TRON ووقود الشبكات وتنبيهات العناوين.</p>
 
 <p align="center">
   <strong>🌐 <a href="https://mbotj.com/ar/">mbotj.com</a></strong>
@@ -11,10 +11,17 @@
 </p>
 
 <p align="center" dir="rtl">
-  <a href="https://mbotj.com/ar/#catalog">المنتجات</a> · <a href="https://mbotj.com/ar/#knowledge-help">مركز المعرفة</a> · <a href="https://mbotj.com/ar/#rules">شروط الشراء</a> · <a href="https://mbotj.com/ar/#supplier">الشراكات</a>
+  <a href="https://mbotj.com/ar/products/">المنتجات</a> · <a href="https://mbotj.com/ar/#knowledge-help">مركز المعرفة</a> · <a href="https://mbotj.com/ar/#rules">شروط الشراء</a> · <a href="https://mbotj.com/ar/#supplier">الشراكات</a>
 </p>
 
 <div dir="rtl">
+
+## اختر حسب هدفك
+
+- [إهداء بريميوم أو النجوم](https://mbotj.com/ar/help/telegram-premium-stars/)
+- [تعزيز قناة](https://mbotj.com/ar/products/channel-boost/)
+- [اختيار شريحة سفر](https://mbotj.com/ar/help/choose-travel-esim/)
+- [تأجير طاقة TRON](https://mbotj.com/ar/products/tron-energy/) · [وقود الشبكات](https://mbotj.com/ar/products/multichain-gas/)
 
 ## المنتجات والباقات ودليل الاختيار
 
@@ -22,29 +29,29 @@
 
 | المنتج | الاستخدام وطريقة الاختيار |
 | ---: | ---: |
-| [اشتراك Telegram Premium](https://mbotj.com/ar/#service-membership) | اشترك لنفسك أو أهدِ صديقًا اشتراكًا لمدة 3 أو 6 أو 12 شهرًا. تحقق من اسم المستخدم وملفه قبل الدفع ثم راجع حالة الاشتراك في حساب المستلم. |
-| [نجوم Telegram Stars](https://mbotj.com/ar/#service-stars) | تُستخدم لدفع ثمن المحتوى الرقمي على تيليجرام. قارن مثلًا بين 50 و100 و250 و500 نجمة. تأكد من المستلم والسعر الإجمالي ثم راجع رصيد النجوم. |
-| [تعزيز القناة](https://mbotj.com/ar/help/channel-boost/) | أدخل اسم المستخدم العام للقناة أو المجموعة وعدد التعزيزات. راجع سعر الشريحة. عند تأكيد التنفيذ الجزئي يعود ثمن التعزيزات المتبقية تلقائيًا. |
-| [شريحة eSIM للبيانات](https://mbotj.com/ar/#service-esim) | للخرائط والمحادثة والإنترنت. قارن 3 غيغابايت لثلاثة أيام و15 غيغابايت لثلاثين يومًا. في رحلة إلى هونغ كونغ وماكاو تأكد من شمول الوجهتين. |
-| [شريحة eSIM برقم](https://mbotj.com/ar/#service-esim) | راجع منطقة الرقم ودعم المكالمات والرسائل النصية. قد لا تصل رسائل التحقق من بعض الخدمات. |
-| [شريحة eSIM قابلة للشحن](https://mbotj.com/ar/#service-esim) | للإقامة الطويلة قارن باقات 90 و180 و365 يومًا. تأكد من إمكانية شحن الخط نفسه وراجع الرقم والبيانات المتبقية في المتجر الأصلي. |
-| [تأجير طاقة TRON السريع](https://mbotj.com/ar/#service-energy) | للاستخدام القصير قارن مدة 15 دقيقة بساعة واحدة. راجع عنوان الاستلام وكمية الطاقة ووقت البدء. |
-| [وقود الشبكات](https://mbotj.com/ar/help/multichain-gas/) | اشحن العملة الأصلية لدفع رسوم الشبكة. طابق الشبكة والعملة مع محفظتك ثم اختر الكمية وراجع السعر الشامل للرسوم. |
-| [طاقة بالمدة أو بالمعاملة](https://mbotj.com/ar/#service-energy) | للاستخدام المتكرر قارن 24 ساعة و72 ساعة و30 يومًا. للباقات بالمعاملة راجع العدد وحصة كل معاملة وصلاحية الرصيد المتبقي. |
-| [تبديل TRX](https://mbotj.com/ar/#service-exchange) | على شبكة TRON. تحقق من اتجاه التبديل وشبكة الاستلام والكمية المتوقعة من TRX. |
-| [تبديل GRAM](https://mbotj.com/ar/#service-exchange) | على شبكة TON. تحقق من الأصل وعنوان الاستلام ثم راجع النتيجة في الطلب الأصلي. |
-| [تنبيهات العناوين](https://mbotj.com/ar/#service-monitor) | لتتبع التحويلات الواردة أو الصادرة اختر باقة وأضف عنوانًا عامًا وحدد الأصل ونطاق المبالغ. تشمل التنبيهات الحركات الجديدة المطابقة فقط. |
-| [حسابات Telegram1](https://mbotj.com/ar/#service-telegram) | قارن البلد ورمز الاتصال وعمر الحساب والاشتراك وملفات التسليم ومهلة الفحص. |
-| [حسابات Telegram2](https://mbotj.com/ar/#service-telegram) | قائمة ثانية لحسابات تيليجرام. قارن صيغ التسليم والشروط للمنطقة نفسها. الرقم يحدد القائمة ولا يدل على مستوى الحساب. |
-| [استقبال رسائل SMS](https://mbotj.com/ar/#service-sms) | اختر البلد والخدمة والصلاحية واعرض الرسائل في «أرقامي». راجع قيود العمر والمنطقة والاستخدام. |
-| [بروكسي IP](https://mbotj.com/ar/#catalog-proxy-ip) | للمعاينة فقط. قارن IPv4 المخصص والمشترك وIPv6 وبروكسي تيليجرام من حيث التطبيق والبروتوكول والمنطقة وطريقة الوصول والمدة. |
-| [الترويج على منصات التواصل](https://mbotj.com/ar/#service-traffic) | حدد ما إذا كانت الخدمة تخص قناة أو ملفًا أو منشورًا وراجع المقياس والكمية والمدة. استخدم روابط عامة مأذونًا بها فقط. |
+| [اشتراك Telegram Premium](https://mbotj.com/ar/products/telegram-premium/) | اشترك لنفسك أو أهدِ صديقًا اشتراكًا لمدة 3 أو 6 أو 12 شهرًا. تحقق من اسم المستخدم وملفه قبل الدفع ثم راجع حالة الاشتراك في حساب المستلم. |
+| [نجوم Telegram Stars](https://mbotj.com/ar/products/telegram-stars/) | تُستخدم لدفع ثمن المحتوى الرقمي على تيليجرام. قارن مثلًا بين 50 و100 و250 و500 نجمة. تأكد من المستلم والسعر الإجمالي ثم راجع رصيد النجوم. |
+| [تعزيز القناة](https://mbotj.com/ar/products/channel-boost/) | أدخل اسم المستخدم العام للقناة أو المجموعة وعدد التعزيزات. راجع سعر الشريحة. عند تأكيد التنفيذ الجزئي يعود ثمن التعزيزات المتبقية تلقائيًا. |
+| [شريحة eSIM للبيانات](https://mbotj.com/ar/products/esim/) | من أمثلة اليابان 3 غيغابايت لثلاثة أيام أو 30 غيغابايت لمدة 15 يوماً. وفي تايلاند 1 أو 20 غيغابايت لأسبوع. راجع المتاح في البوت. |
+| [شريحة eSIM برقم](https://mbotj.com/ar/products/esim/) | راجع منطقة الرقم ودعم المكالمات والرسائل النصية. قد لا تصل رسائل التحقق من بعض الخدمات. |
+| [شريحة eSIM قابلة للشحن](https://mbotj.com/ar/products/esim/) | للإقامة الطويلة قارن باقات 90 و180 و365 يومًا. تأكد من إمكانية شحن الخط نفسه وراجع الرقم والبيانات المتبقية في المتجر الأصلي. |
+| [تأجير طاقة TRON السريع](https://mbotj.com/ar/products/tron-energy/) | للاستخدام القصير قارن مدة 15 دقيقة بساعة واحدة. راجع عنوان الاستلام وكمية الطاقة ووقت البدء. |
+| [وقود الشبكات](https://mbotj.com/ar/products/multichain-gas/) | اشحن العملة الأصلية لدفع رسوم الشبكة. طابق الشبكة والعملة مع محفظتك ثم اختر الكمية وراجع السعر الشامل للرسوم. |
+| [طاقة بالمدة أو بالمعاملة](https://mbotj.com/ar/products/tron-energy/) | للاستخدام المتكرر قارن 24 ساعة و72 ساعة و30 يومًا. للباقات بالمعاملة راجع العدد وحصة كل معاملة وصلاحية الرصيد المتبقي. |
+| [تبديل TRX](https://mbotj.com/ar/products/token-exchange/) | على شبكة TRON. تحقق من اتجاه التبديل وشبكة الاستلام والكمية المتوقعة من TRX. |
+| [تبديل GRAM](https://mbotj.com/ar/products/token-exchange/) | على شبكة TON. تحقق من الأصل وعنوان الاستلام ثم راجع النتيجة في الطلب الأصلي. |
+| [تنبيهات العناوين](https://mbotj.com/ar/products/address-monitoring/) | لتتبع التحويلات الواردة أو الصادرة اختر باقة وأضف عنوانًا عامًا وحدد الأصل ونطاق المبالغ. تشمل التنبيهات الحركات الجديدة المطابقة فقط. |
+| [حسابات Telegram1](https://mbotj.com/ar/products/telegram-account/) | قارن البلد ورمز الاتصال وعمر الحساب والاشتراك وملفات التسليم ومهلة الفحص. |
+| [حسابات Telegram2](https://mbotj.com/ar/products/telegram-account/) | قائمة ثانية لحسابات تيليجرام. قارن صيغ التسليم والشروط للمنطقة نفسها. الرقم يحدد القائمة ولا يدل على مستوى الحساب. |
+| [استقبال رسائل SMS](https://mbotj.com/ar/products/sms/) | اختر البلد والخدمة والصلاحية واعرض الرسائل في «أرقامي». راجع قيود العمر والمنطقة والاستخدام. |
+| [بروكسي IP](https://mbotj.com/ar/products/proxy-ip/) | قارن IPv4 المخصص والمشترك وIPv6 وبروكسي تيليجرام من حيث التطبيق والبروتوكول والمنطقة وطريقة الوصول والمدة. |
+| [الترويج على منصات التواصل](https://mbotj.com/ar/products/traffic-service/) | حدد ما إذا كانت الخدمة تخص قناة أو ملفًا أو منشورًا وراجع المقياس والكمية والمدة. استخدم روابط عامة مأذونًا بها فقط. |
 | [المنتجات الرقمية](https://mbotj.com/ar/#service-store) | تشمل رموز الاسترداد والنصوص والملفات. افتح رسالة التسليم في المتجر الأصلي وراجع الكمية والتعليمات. |
 | [السلع المادية](https://mbotj.com/ar/#service-store) | راجع مناطق الشحن والمدة المتوقعة وشروط ما بعد البيع في وصف السلعة. |
 
-### [حسابات المنصات وخدمات الترويج](https://mbotj.com/ar/#catalog-platform-accounts)
+### [حسابات المنصات وخدمات الترويج](https://mbotj.com/ar/products/accounts/)
 
-الحسابات للمعاينة فقط. اختر المنصة لمراجعة محتويات التسليم ومهلة الفحص وشروط الشراء.
+الحسابات اختر المنصة لمراجعة محتويات التسليم ومهلة الفحص وشروط الشراء.
 
 [Facebook](https://mbotj.com/ar/#rule-facebook-account) · [TikTok](https://mbotj.com/ar/#rule-tiktok-account) · [Instagram](https://mbotj.com/ar/#rule-instagram-account) · [Threads](https://mbotj.com/ar/#rule-threads-account) · [X / Twitter](https://mbotj.com/ar/#rule-x-account) · [Discord](https://mbotj.com/ar/#rule-discord-account) · [LinkedIn](https://mbotj.com/ar/#rule-linkedin-account) · [البريد الإلكتروني](https://mbotj.com/ar/#rule-email-account) · [Apple ID](https://mbotj.com/ar/#rule-apple-id)
 
