@@ -27,6 +27,8 @@
 
 ## 快速选购
 
+[下单前核对表](guides/telegram-gifts-and-travel.md) · 对比 Premium 月均费用、计算 Stars 缺口、检查旅行 eSIM 能否覆盖返程当天。
+
 - [我想赠送会员或星币](https://mbotj.com/help/telegram-premium-stars/)
 - [我想给频道助力](https://mbotj.com/products/channel-boost/)
 - [我需要旅行上网](https://mbotj.com/help/choose-travel-esim/)
