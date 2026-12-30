@@ -29,6 +29,7 @@
 
 [下单前核对表](guides/telegram-gifts-and-travel.md) · 对比 Premium 月均费用、计算 Stars 缺口、检查旅行 eSIM 能否覆盖返程当天。
 
+- [只用五个月，年付更便宜吗？按实际使用月份比较 Premium 总价](https://yimadui.com/guide/premium-monthly-cost?utm_source=github&utm_medium=referral&utm_campaign=mbotj_readme)
 - [我想赠送会员或星币](https://mbotj.com/help/telegram-premium-stars/)
 - [我想给频道助力](https://mbotj.com/products/channel-boost/)
 - [我需要旅行上网](https://mbotj.com/help/choose-travel-esim/)
