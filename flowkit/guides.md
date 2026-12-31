@@ -1,7 +1,22 @@
-<!-- flowkit-guides 7db405a48bb012bf0f9d8398050461bea8b8867e5b96a57e643bb9a3e3c11728 -->
+<!-- flowkit-guides d7102dde59ae633f47427229b9488bb31f9f24be92bb9ba398a82e6da5022d06 -->
 # MBOTJ · 星轨精选
 
 - [MBOTJ](https://yimadui.com/p/mbotj?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
+- [如何从代理中心开一家 Telegram 店并检查首件商品？](https://yimadui.com/guide/mbotj-seller-guide?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
+- [本店商品如何区分数字交付和实物发货？](https://yimadui.com/guide/mbotj-store-guide?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
+- [平台账号目录怎么查交付清单和售后范围？](https://yimadui.com/guide/mbotj-accounts-guide?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
+- [社媒推广如何核对链接类型和交付范围？](https://yimadui.com/guide/mbotj-social-guide?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
+- [地址监听如何只接收指定资产的转入提醒？](https://yimadui.com/guide/mbotj-monitor-guide?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
+- [多链燃料如何核对网络、币种和含费总价？](https://yimadui.com/guide/mbotj-gas-guide?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
+- [TRON 能量的闪租、限时和按笔套餐怎么比较？](https://yimadui.com/guide/mbotj-energy-guide?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
+- [代币兑换确认页如何看方向、网络和实收数量？](https://yimadui.com/guide/mbotj-exchange-guide?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
+- [代理 IP 怎样选协议、授权方式与租期？](https://yimadui.com/guide/mbotj-proxy-guide?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
+- [接码服务在哪里查已购号码和有效期？](https://yimadui.com/guide/mbotj-sms-guide?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
+- [MBOTJ 的 TG 账号目录如何区分？交付异常怎样反馈？](https://yimadui.com/guide/mbotj-telegram-guide?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
+- [频道助力如何核对目标、阶梯价与完成数量？](https://yimadui.com/guide/mbotj-boost-guide?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
+- [Telegram Stars 星币需要多少颗？怎样核对到账？](https://yimadui.com/guide/mbotj-stars-guide?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
+- [如何在 MBOTJ 为自己或好友开通 Telegram Premium？](https://yimadui.com/guide/mbotj-premium-guide?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
+- [MBOTJ 的 AI 会员、点数和账号有什么区别？](https://yimadui.com/guide/mbotj-ai-plan-credits?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
 - [给朋友送 Telegram 会员或 Stars，怎样核对收件账号？](https://yimadui.com/guide/telegram-gift-checklist?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
 - [Telegram Premium 订多久合适？用总价和使用月份算一遍](https://yimadui.com/guide/premium-monthly-cost?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
 - [七晚八天买几天的 eSIM？按起算时刻检查返程覆盖](https://yimadui.com/guide/esim-eight-day-trip?utm_source=github&utm_medium=referral&utm_campaign=mbotj_guides)
